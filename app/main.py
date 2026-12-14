@@ -9,6 +9,7 @@ from fastapi import FastAPI
 from app.api import auth as auth_api
 from app.api import ocr as ocr_api
 from app.api import parent as parent_api
+from app.api import question as question_api
 from app.api import teacher_applications as teacher_app_api
 from app.auth.middleware import AuthMiddleware
 from app.core.config import get_settings
@@ -31,6 +32,7 @@ def create_app() -> FastAPI:
     app.include_router(parent_api.public_router)
     app.include_router(parent_api.protected_router)
     app.include_router(teacher_app_api.router)
+    app.include_router(question_api.router)
     app.include_router(ocr_api.router)
 
     @app.get("/health")

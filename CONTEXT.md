@@ -87,7 +87,12 @@ Teacher four-tab surface for AI generation, manual entry, OCR import, and bank o
 Provenance of an item: AI-generated, manual, daily practice, or OCR import — never fabricated.
 
 **Four-Dimension Audit / 四维安全审核**:
-Mandatory checks on AI chemistry content: coefficient balance, reaction conditions, product stability, molecular structure. Outcomes: `passed` | `warning` | `blocked`.
+Deterministic review of chemical equations across four dimensions: coefficient balance, reaction conditions, product stability, molecular structure. Per-dimension outcomes may include `warning`; the composite **Audit Overall** is only `passed` or `blocked`.
+_Avoid_: treating dimension-level `warning` as overall status; using LLM alone for hazard/balance judgment
+
+**Audit Overall / 审核综合结果**:
+Equation-level disposition after four-dimension review: `passed` (may surface to users; warnings remain in the report) or `blocked` (must not auto-release as a correct/final equation). Hard block is driven by failed balance (and other configured hard fails); condition/product warnings alone do not block.
+_Avoid_: conflating with Question.audit_status until a write-path change maps them explicitly
 
 **QuestionSet / 真题集**:
 Named collection of historical or custom exam items with region/year metadata.
