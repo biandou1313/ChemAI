@@ -1,0 +1,143 @@
+# ChemAI（智辅化学）
+
+Glossary for the ChemAI high-school chemistry AI teaching platform. Use these canonical terms in issues, specs, code names, and reviews. Implementation details do not belong here.
+
+## Core entities · 核心实体
+
+**School / 学校**:
+Top-level tenant container that owns grades, teachers, and school-scoped data.
+_Avoid_: Organization, campus (unless distinguishing physical sites)
+
+**Grade / 年级**:
+A school year band under a school (e.g. 高一 / 高二 / 高三).
+
+**Class / 班级**:
+A teaching group under a grade that contains students and exam records.
+
+**Teacher / 教师**:
+A school staff member with approval status and RBAC role (admin / academic / subject lead / teacher).
+
+**Student / 学生**:
+Learner in a class; holds barrier profile, practice tracking, and parent binding code.
+
+**Parent / 家长**:
+Guardian bound to one or more students via binding codes; receives reports and alerts only for bound children.
+
+**Account / 账户**:
+Unified login identity linking username/password to exactly one role entity (teacher, student, or parent).
+
+**ExamRecord / 考试记录**:
+A class-scoped exam, practice, or homework session with lifecycle state and aggregate stats.
+
+**Question / 题目**:
+A chemistry item with stem, options/answer, knowledge tags, difficulty, source, and audit status.
+
+**StudentAnswer / 学生作答**:
+One student's response to a question in an exam/practice, including correctness and barrier label.
+
+## Learning concepts · 学习概念
+
+**KnowledgePoint / 知识点**:
+A node in the chemistry knowledge graph (name, category, error rate, related questions).
+
+**ZPD / 最近发展区**:
+Adaptive practice targeting zone: items slightly beyond current mastery for a barrier type.
+
+**ReviewTask / 间隔复习任务**:
+Ebbinghaus-spaced revisit of a wrong item across mastery levels 0–5.
+
+**WarningLog / 学情预警**:
+Automated alert for inactivity, score drop, high error rate, or new barrier appearance.
+
+**StudentParentBinding / 亲子绑定**:
+Link between parent and student established by a six-digit binding code.
+
+## Diagnosis concepts · 诊断概念
+
+**BarrierType / 障碍类型**:
+Three-way root-cause label for a wrong answer: `concept` (概念理解型), `reading` (审题障碍型), `expression` (表述障碍型).
+_Avoid_: error type, mistake category (use BarrierType)
+
+**Barrier Profile / 障碍画像**:
+Per-student distribution of the three barrier types summing to 1.0, updated after diagnosis.
+
+**Confidence / 诊断置信度**:
+Score on a diagnosis conclusion; values below 0.7 MUST surface “建议人工复核”.
+
+**Teacher Override / 教师覆盖**:
+Teacher-authored correction of a student's barrier profile or answer judgment that re-triggers downstream diagnosis when required.
+
+## Questions & exams · 题目与考试
+
+**QuestionType / 题型**:
+`choice` | `fill` | `calc` | `experiment` | `inference`.
+
+**Difficulty / 难度**:
+`easy` | `medium` | `hard` | `competition` (competition is manual-entry only for generation).
+
+**Exam State / 考试状态**:
+Lifecycle: `Draft` → `AddingQuestions` → `Published` → `InProgress` → `Completed` (plus delete from Draft).
+
+**Exam Workbench / 出题工作台**:
+Teacher four-tab surface for AI generation, manual entry, OCR import, and bank operations.
+
+**Question Source / 题目来源**:
+Provenance of an item: AI-generated, manual, daily practice, or OCR import — never fabricated.
+
+**Four-Dimension Audit / 四维安全审核**:
+Mandatory checks on AI chemistry content: coefficient balance, reaction conditions, product stability, molecular structure. Outcomes: `passed` | `warning` | `blocked`.
+
+**QuestionSet / 真题集**:
+Named collection of historical or custom exam items with region/year metadata.
+
+**HistoricalExam / 历年真题**:
+Preloaded gaokao/mock items used as RAG grounding for generation and search.
+
+## Agent concepts · Agent 概念
+
+**Persona / 角色人格**:
+One of `teacher` | `student` | `parent` | `tutor`; controls system prompt and visible tool set.
+
+**Gateway / 意图网关**:
+Pre-agent classifier that routes `chat` vs `navigate` and may suggest tools / LLM provider.
+
+**GuardState / 护栏状态**:
+Per-request safety layer: prereqs, call limits, dedupe, approval gates, recursion cap.
+
+**TOOL_META / 工具元数据**:
+Registry mapping tools to personas and `call_limit`; intersects with Persona YAML whitelist.
+
+**ReAct Agent / 单智能体**:
+LangGraph `create_react_agent` v2 path: one agent selects among persona-filtered tools.
+
+**SSE Event / 流式事件**:
+Server-sent stream types such as text, tool_call, tool_result, component, navigate, approval, done.
+
+**Approval Gate / 审批门控**:
+Interrupt requiring teacher confirmation before destructive tools execute side effects.
+
+## OCR concepts · OCR 概念
+
+**UploadSession / 上传会话**:
+Tracks a batch of answer-sheet uploads through preview → ready → grade/import → done/cancel.
+
+**UploadSession State / 上传会话状态**:
+Includes uploaded, previewing, ready, processing, completed/failed, and degradation-in-progress variants.
+
+**OCR Engine Chain / OCR 引擎降级链**:
+Sheet images: PP-OCRv6 → Baidu OCR → VLM; PDFs: MinerU → Baidu → VLM.
+
+**StudentSubmission / 学生提交**:
+Per-student sheet artifact for an exam: raw image, graded image, answers, score.
+
+**Grading Task / 批改任务**:
+Teacher-facing unit that holds OCR raw output and per-question grade results for a sheet.
+
+## Safety & product boundaries · 安全与产品边界
+
+**Hazardous Content Ban / 危险内容禁令**:
+System never emits detailed preparation steps for hazardous or controlled chemicals.
+
+**MDEI / 月诊断错题数**:
+North-star metric: Monthly Diagnosed Error Items.
+_Avoid_: weekly active teachers as the primary success metric
