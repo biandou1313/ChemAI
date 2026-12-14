@@ -1,0 +1,518 @@
+[
+  {
+    "id": "combo_1",
+    "category": "combo",
+    "equation": "2H2 + O2 -> 2H2O",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "combo_2",
+    "category": "combo",
+    "equation": "N2 + 3H2 -> 2NH3",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "combo_3",
+    "category": "combo",
+    "equation": "2Mg + O2 -> 2MgO",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "combo_4",
+    "category": "combo",
+    "equation": "4Al + 3O2 -> 2Al2O3",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "combo_5",
+    "category": "combo",
+    "equation": "C + O2 -> CO2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "combo_6",
+    "category": "combo",
+    "equation": "2C + O2 -> 2CO",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "combo_7",
+    "category": "combo",
+    "equation": "S + O2 -> SO2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "combo_8",
+    "category": "combo",
+    "equation": "2SO2 + O2 -> 2SO3",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "combo_9",
+    "category": "combo",
+    "equation": "CaO + H2O -> Ca(OH)2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "combo_10",
+    "category": "combo",
+    "equation": "CO2 + H2O -> H2CO3",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "combo_11",
+    "category": "combo",
+    "equation": "2Na + Cl2 -> 2NaCl",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "combo_12",
+    "category": "combo",
+    "equation": "2Fe + 3Cl2 -> 2FeCl3",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "decomp_1",
+    "category": "decomp",
+    "equation": "2H2O -> 2H2 + O2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "decomp_2",
+    "category": "decomp",
+    "equation": "2KClO3 -> 2KCl + 3O2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "decomp_3",
+    "category": "decomp",
+    "equation": "2HgO -> 2Hg + O2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "decomp_4",
+    "category": "decomp",
+    "equation": "CaCO3 -> CaO + CO2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "decomp_5",
+    "category": "decomp",
+    "equation": "2NaHCO3 -> Na2CO3 + H2O + CO2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "decomp_6",
+    "category": "decomp",
+    "equation": "Cu(OH)2 -> CuO + H2O",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "decomp_7",
+    "category": "decomp",
+    "equation": "2Ag2O -> 4Ag + O2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "decomp_8",
+    "category": "decomp",
+    "equation": "NH4HCO3 -> NH3 + H2O + CO2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "decomp_9",
+    "category": "decomp",
+    "equation": "2H2O2 -> 2H2O + O2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "decomp_10",
+    "category": "decomp",
+    "equation": "2NaNO3 -> 2NaNO2 + O2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "disp_1",
+    "category": "disp",
+    "equation": "Zn + H2SO4 -> ZnSO4 + H2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "disp_2",
+    "category": "disp",
+    "equation": "Fe + CuSO4 -> FeSO4 + Cu",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "disp_3",
+    "category": "disp",
+    "equation": "2Na + 2H2O -> 2NaOH + H2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "disp_4",
+    "category": "disp",
+    "equation": "Cu + 2AgNO3 -> Cu(NO3)2 + 2Ag",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "disp_5",
+    "category": "disp",
+    "equation": "Cl2 + 2NaBr -> 2NaCl + Br2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "disp_6",
+    "category": "disp",
+    "equation": "C + 2CuO -> 2Cu + CO2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "disp_7",
+    "category": "disp",
+    "equation": "Mg + 2HCl -> MgCl2 + H2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "disp_8",
+    "category": "disp",
+    "equation": "2Al + 3CuSO4 -> Al2(SO4)3 + 3Cu",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "metathesis_1",
+    "category": "metathesis",
+    "equation": "NaOH + HCl -> NaCl + H2O",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "metathesis_2",
+    "category": "metathesis",
+    "equation": "AgNO3 + NaCl -> AgCl + NaNO3",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "metathesis_3",
+    "category": "metathesis",
+    "equation": "BaCl2 + Na2SO4 -> BaSO4 + 2NaCl",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "metathesis_4",
+    "category": "metathesis",
+    "equation": "Ca(OH)2 + CO2 -> CaCO3 + H2O",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "metathesis_5",
+    "category": "metathesis",
+    "equation": "Na2CO3 + 2HCl -> 2NaCl + H2O + CO2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "metathesis_6",
+    "category": "metathesis",
+    "equation": "CuSO4 + 2NaOH -> Cu(OH)2 + Na2SO4",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "metathesis_7",
+    "category": "metathesis",
+    "equation": "CaCO3 + 2HCl -> CaCl2 + H2O + CO2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "metathesis_8",
+    "category": "metathesis",
+    "equation": "NH4Cl + NaOH -> NaCl + H2O + NH3",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "redox_1",
+    "category": "redox",
+    "equation": "2Fe + 3Cl2 -> 2FeCl3",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "redox_2",
+    "category": "redox",
+    "equation": "4Fe + 3O2 -> 2Fe2O3",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "redox_3",
+    "category": "redox",
+    "equation": "2Cu + O2 -> 2CuO",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "redox_4",
+    "category": "redox",
+    "equation": "C + 2CuO -> 2Cu + CO2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "redox_5",
+    "category": "redox",
+    "equation": "3CO + Fe2O3 -> 2Fe + 3CO2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "redox_6",
+    "category": "redox",
+    "equation": "2Al + Fe2O3 -> 2Fe + Al2O3",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "redox_7",
+    "category": "redox",
+    "equation": "4NH3 + 5O2 -> 4NO + 6H2O",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "redox_8",
+    "category": "redox",
+    "equation": "2NO + O2 -> 2NO2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "redox_9",
+    "category": "redox",
+    "equation": "4HCl + MnO2 -> MnCl2 + Cl2 + 2H2O",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "redox_10",
+    "category": "redox",
+    "equation": "2KMnO4 -> K2MnO4 + MnO2 + O2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "redox_11",
+    "category": "redox",
+    "equation": "H2 + CuO -> Cu + H2O",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "redox_12",
+    "category": "redox",
+    "equation": "2H2S + 3O2 -> 2SO2 + 2H2O",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "redox_13",
+    "category": "redox",
+    "equation": "2KClO3 -> 2KCl + 3O2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "redox_14",
+    "category": "redox",
+    "equation": "CH4 + 2O2 -> CO2 + 2H2O",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "organic_1",
+    "category": "organic",
+    "equation": "CH4 + 2O2 -> CO2 + 2H2O",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "organic_2",
+    "category": "organic",
+    "equation": "2C2H6 + 7O2 -> 4CO2 + 6H2O",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "organic_3",
+    "category": "organic",
+    "equation": "C2H4 + 3O2 -> 2CO2 + 2H2O",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "organic_4",
+    "category": "organic",
+    "equation": "2C2H2 + 5O2 -> 4CO2 + 2H2O",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "organic_5",
+    "category": "organic",
+    "equation": "C2H5OH + 3O2 -> 2CO2 + 3H2O",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "organic_6",
+    "category": "organic",
+    "equation": "2CH3OH + 3O2 -> 2CO2 + 4H2O",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "organic_7",
+    "category": "organic",
+    "equation": "C3H8 + 5O2 -> 3CO2 + 4H2O",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "organic_8",
+    "category": "organic",
+    "equation": "2C4H10 + 13O2 -> 8CO2 + 10H2O",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "ionic_1",
+    "category": "ionic",
+    "equation": "H + OH -> H2O",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "ionic_2",
+    "category": "ionic",
+    "equation": "Ag + Cl -> AgCl",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "ionic_3",
+    "category": "ionic",
+    "equation": "Ba + SO4 -> BaSO4",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "ionic_4",
+    "category": "ionic",
+    "equation": "Ca + CO3 -> CaCO3",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "ionic_5",
+    "category": "ionic",
+    "equation": "Zn + 2H -> Zn + H2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "ionic_6",
+    "category": "ionic",
+    "equation": "2H + CO3 -> H2O + CO2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "ionic_7",
+    "category": "ionic",
+    "equation": "Cu + 2Ag -> Cu + 2Ag",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "ionic_8",
+    "category": "ionic",
+    "equation": "Fe + 2H -> Fe + H2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "ionic_9",
+    "category": "ionic",
+    "equation": "Mg + 2H -> Mg + H2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "ionic_10",
+    "category": "ionic",
+    "equation": "2Al + 6H -> 2Al + 3H2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "electrode_1",
+    "category": "electrode",
+    "equation": "2H2O -> 2H2 + O2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "electrode_2",
+    "category": "electrode",
+    "equation": "2NaCl + 2H2O -> 2NaOH + H2 + Cl2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "electrode_3",
+    "category": "electrode",
+    "equation": "4OH -> 2H2O + O2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "electrode_4",
+    "category": "electrode",
+    "equation": "2H -> H2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "electrode_5",
+    "category": "electrode",
+    "equation": "2Cl -> Cl2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "electrode_6",
+    "category": "electrode",
+    "equation": "2CuO -> 2Cu + O2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "industrial_1",
+    "category": "industrial",
+    "equation": "N2 + 3H2 -> 2NH3",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "industrial_2",
+    "category": "industrial",
+    "equation": "2SO2 + O2 -> 2SO3",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "industrial_3",
+    "category": "industrial",
+    "equation": "SO3 + H2O -> H2SO4",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "industrial_4",
+    "category": "industrial",
+    "equation": "4FeS2 + 11O2 -> 2Fe2O3 + 8SO2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "industrial_5",
+    "category": "industrial",
+    "equation": "2SO2 + O2 -> 2SO3",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "industrial_6",
+    "category": "industrial",
+    "equation": "CaCO3 -> CaO + CO2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "industrial_7",
+    "category": "industrial",
+    "equation": "CaO + H2O -> Ca(OH)2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "industrial_8",
+    "category": "industrial",
+    "equation": "Ca(OH)2 + CO2 -> CaCO3 + H2O",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "industrial_9",
+    "category": "industrial",
+    "equation": "2NaCl + 2H2O -> 2NaOH + H2 + Cl2",
+    "expect_balance": "passed"
+  },
+  {
+    "id": "industrial_10",
+    "category": "industrial",
+    "equation": "C + H2O -> CO + H2",
+    "expect_balance": "passed"
+  }
+]

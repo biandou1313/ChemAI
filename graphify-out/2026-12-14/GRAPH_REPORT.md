@@ -1,17 +1,17 @@
 # Graph Report - ChemAI  (2026-12-14)
 
 ## Corpus Check
-- 172 files · ~129,946 words
+- 227 files · ~146,530 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 50 file(s) not represented in the graph (top: (none) 49, .mdc 1)
+- Unclassified: 52 file(s) not represented in the graph (top: (none) 49, .mdc 1, .ini 1)
 
 ## Summary
-- 1784 nodes · 1706 edges · 245 communities (170 shown, 75 thin omitted)
-- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
+- 2300 nodes · 2795 edges · 258 communities (189 shown, 69 thin omitted)
+- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 71 edges (avg confidence: 0.94)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `3a436197`
+- Built from commit: `947a10dc`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -34,7 +34,6 @@
 - Ask Matt
 - ADDED Requirements
 - Diagnosing Bugs
-- 29-Agent对话系统设计.md
 - ADDED Requirements
 - Steps
 - Test-Driven Development
@@ -56,7 +55,7 @@
 - 三、事件→渲染映射
 - 31. 评测体系设计
 - 一、教师端核心流程
-- Process
+- test_alembic_migrations.py
 - Answers to common questions
 - <Questionnaire title>
 - writing-shape/SKILL.md
@@ -69,7 +68,7 @@
 - 开发流程
 - 37. 技术选型与工具链 — ChemAI
 - DESIGN.md — ChemAI Frontend Visual Rules
-- 二、文档目录
+- identity/models.py
 - Sections
 - writing-beats/SKILL.md
 - graphify reference: query, path, explain
@@ -81,7 +80,7 @@
 - 29. Agent 对话系统设计
 - 七、Agent 工具设计
 - 27. 自适应练习引擎设计
-- 七、错题强化训练子系统
+- 28. 间隔复习与错题强化训练系统设计
 - 五、自校正检索循环
 - ChemAI（智辅化学）
 - 24. AI出题与题库管理系统设计
@@ -102,11 +101,11 @@
 - graphify
 - extraction-spec.md
 - agents/triage-labels.md
-- 40. Agentic GraphRAG 知识系统设计
+- 一、系统定位：从 Vector RAG 到 Agentic GraphRAG
 - 系统架构图 — ChemAI 智辅化学
 - 五、LLM 诊断 Prompt 设计
-- 三、自适应策略矩阵
-- 七、练习效果追踪
+- deps.py
+- auth.py
 - 4.2 四个 Persona 详情
 - 30. 学情分析与预警系统设计
 - 十一、边界条件与错误处理
@@ -115,7 +114,7 @@
 - 25. 四维安全审核引擎设计
 - 4.1 化学合理性规则库
 - 4.2 关键词规则库
-- 28. 间隔复习与错题强化训练系统设计
+- Decisions
 - 九、记忆管理
 - 四、文档解析引擎架构 (三引擎策略)-为了防止不出结果做了多层兜底-MVP（走MINERu和百度的OCR）
 - 七、LLM 批改引擎
@@ -124,10 +123,10 @@
 - 十六、LLM 服务能力总览
 - 三、维度 2：反应条件审核 (Reaction Conditions)
 - 十、班级障碍分布聚合
-- 二、ZPD 模型设计
-- 八、前端学生练习页
-- 八、前端设计
-- 5.4 Critic Node：子图完备性评估
+- ADDED Requirements
+- api/parent.py
+- Requirements
+- ADDED Requirements
 - 十、设计决策（着重消化-真实设计过程中的一些真实决策）
 - 六、OCRTask 批量调度系统
 - 十一、Agent 工具集成
@@ -141,9 +140,9 @@
 - 十一、前端诊断页面
 - 一、系统定位
 - 三、诊断流程
-- 三、ReviewTask 状态机
-- 四、升降级规则
-- 九、每日练习自动推送调度器
+- Requirements
+- ADDED Requirements
+- Base
 - 二十一、前端 SSE 客户端处理
 - 五、Guard 护栏层
 - 六、Gateway 意图分类器
@@ -154,13 +153,13 @@
 - 九、前端面板页面设计
 - 班级/年级对比
 - 二、Agent-Graph 交互架构
-- 四、知识子图 -> Prompt 上下文注入
-- 5.5 Supplement Retrieval：策略化补充检索
+- 40. Agentic GraphRAG 知识系统设计
+- Requirements
 - 7.3 get_learning_path
 - 7.4 get_prerequisites
 - 一、系统定位与设计目标
 - 三、UploadSession 状态机
-- 十三、真题库服务加载策略
+- ADDED Requirements
 - 一、系统定位与设计目标
 - 九、知识图谱
 - 一、系统定位与设计目标
@@ -170,12 +169,12 @@
 - 二、三维障碍分类模型
 - 七、BarrierConfig 教师自定义
 - 八、教师覆盖机制
-- 接口说明
-- 效果追踪升级设计
-- 设计决策
-- 二、艾宾浩斯 6 级掌握度模型
-- 五、同步机制
-- 六、到期复习与用户反馈
+- ADDED Requirements
+- Requirements
+- Requirements
+- ADR-0013: Auth stack, four-role RBAC, and domain package layout
+- db.py
+- Tasks
 - 十一、错误处理
 - 十二、MCP 工具服务器
 - 十四、LLM Provider 多路回退
@@ -189,35 +188,66 @@
 - 八、Agent 工具交互
 - 九、前端页面设计
 - 九、数据写入链路
-- 一、系统定位
-- 一、系统定位
+- 三、自适应策略矩阵
+- 七、练习效果追踪
 - 十三、SSE 事件协议
 - 十五、依赖注入容器
 - 二十、chem_skills 目录设计
 - 二十二、逻辑 工厂模式
 - agent/__init__.py
+- Proposal
+- 二、ZPD 模型设计
+- auth/__init__.py
+- equation_audit.py
+- auth_service.py
+- ADDED Requirements
 - app/__init__.py
-- main.py
+- middleware.py
+- 二、文档目录
+- 20. 信息架构与导航设计 — ChemAI（智辅化学）
+- 八、前端学生练习页
+- 5.4 Critic Node：子图完备性评估
+- 5.5 Supplement Retrieval：策略化补充检索
+- 接口说明
+- 效果追踪升级设计
+- 设计决策
+- 一、系统定位
+- 0014-equation-audit-engine.md
+- 5.1 教师端
+- Design
+- typing
+- Tasks
+- 8.3 学习路径质量
+- 8.5 检索延迟
 
 ## God Nodes (most connected - your core abstractions)
-1. `29. Agent 对话系统设计` - 25 edges
-2. `24. AI出题与题库管理系统设计` - 18 edges
-3. `26. 错题诊断与障碍分类系统设计` - 18 edges
-4. `开发流程` - 18 edges
-5. `27. 自适应练习引擎设计` - 16 edges
-6. `28. 间隔复习与错题强化训练系统设计` - 16 edges
-7. `30. 学情分析与预警系统设计` - 16 edges
-8. `23. 答题卡OCR批改系统设计` - 15 edges
-9. `32. 家长端与通知系统设计` - 15 edges
-10. `25. 四维安全审核引擎设计` - 14 edges
+1. `Base` - 33 edges
+2. `Account` - 27 edges
+3. `29. Agent 对话系统设计` - 25 edges
+4. `AuthError` - 24 edges
+5. `Student` - 22 edges
+6. `audit_equation()` - 20 edges
+7. `Teacher` - 19 edges
+8. `hash_password()` - 18 edges
+9. `School` - 18 edges
+10. `24. AI出题与题库管理系统设计` - 18 edges
 
 ## Surprising Connections (you probably didn't know these)
-- None detected - all connections are within the same source files.
+- `Decisions` --references--> `get_current_user()`  [INFERRED]
+  openspec/changes/equation-audit-engine/design.md → app/auth/deps.py
+- `6.3 发布后行为` --references--> `Student`  [INFERRED]
+  docs/设计文件/24-AI出题与题库管理系统设计.md → app/domain/identity/models.py
+- `与 Agent 诊断工具的交互` --references--> `Student`  [INFERRED]
+  docs/设计文件/27-自适应练习引擎设计.md → app/domain/identity/models.py
+- `诊断结果如何触发练习参数计算` --references--> `Student`  [INFERRED]
+  docs/设计文件/27-自适应练习引擎设计.md → app/domain/identity/models.py
+- `What Changes` --references--> `Account`  [INFERRED]
+  openspec/changes/archive/2026-12-14-data-model-and-auth/proposal.md → app/domain/identity/models.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (245 total, 75 thin omitted)
+## Communities (258 total, 69 thin omitted)
 
 ### Community 0 - "template.sh"
 Cohesion: 0.23
@@ -286,10 +316,6 @@ Nodes (15): ADDED Requirements, Purpose, Requirement: Destructive operations req
 ### Community 18 - "Diagnosing Bugs"
 Cohesion: 0.13
 Nodes (14): Completion criterion: a tight loop that goes red, Diagnosing Bugs, Minimise, Non-deterministic bugs, Phase 1: Build a feedback loop, Phase 2: Reproduce + minimise, Phase 3: Hypothesise, Phase 4: Instrument (+6 more)
-
-### Community 19 - "29-Agent对话系统设计.md"
-Cohesion: 0.10
-Nodes (17): 20. 信息架构与导航设计 — ChemAI（智辅化学）, 3.1 路由策略, 3.2 Agent 驱动的页面导航, 5.1 教师端, 5.2 学生端（移动端 430px 视口）, 5.3 家长端（移动端 430px 视口）, AI Agent 对话主面板, 一、三端角色架构总览 (+9 more)
 
 ### Community 20 - "ADDED Requirements"
 Cohesion: 0.14
@@ -373,11 +399,11 @@ Nodes (31): 10.1 执行流程, 10.2 验收标准, 31. 评测体系设计, 4.1 �
 
 ### Community 40 - "一、教师端核心流程"
 Cohesion: 0.07
-Nodes (29): 1.1 教师注册与入驻审批流程, 1.2 答题卡 OCR 批改闭环, 1.3 AI 出题 → 审核 → 题库 → 考试发布, 1.4 手动/OCR 导题 → 题库管理, 1.5 班级障碍诊断 → 讲评闭环, 1.6 学情分析 → 导出, 1.7 学生管理 → 批量导入 → 分班 → 邀请码, 1.8 自适应练习布置 → 效果追踪 (+21 more)
+Nodes (28): 1.1 教师注册与入驻审批流程, 1.2 答题卡 OCR 批改闭环, 1.3 AI 出题 → 审核 → 题库 → 考试发布, 1.4 手动/OCR 导题 → 题库管理, 1.5 班级障碍诊断 → 讲评闭环, 1.6 学情分析 → 导出, 1.7 学生管理 → 批量导入 → 分班 → 邀请码, 1.8 自适应练习布置 → 效果追踪 (+20 more)
 
-### Community 41 - "Process"
-Cohesion: 0.25
-Nodes (7): 1. Pin the fixed point, 2. Identify the spec source, 3. Identify the standards sources, 4. Spawn both sub-agents in parallel, 5. Aggregate, Process, Why two axes
+### Community 41 - "test_alembic_migrations.py"
+Cohesion: 0.09
+Nodes (20): 1. Pin the fixed point, 2. Identify the spec source, 3. Identify the standards sources, 4. Spawn both sub-agents in parallel, 5. Aggregate, Process, Why two axes, alembic_config (+12 more)
 
 ### Community 42 - "Answers to common questions"
 Cohesion: 0.25
@@ -396,8 +422,8 @@ Cohesion: 0.07
 Nodes (26): 00. ChemAI 总体开发方案, 1.1 九层工具, 1.2 工具用途速查, 1.3 何时用什么, 2.1 七个阶段, 2.2 阶段依赖关系, 2.3 每个阶段的标准流程, 3.1 TDD（实现正确性） (+18 more)
 
 ### Community 46 - "八、评估与验证"
-Cohesion: 0.09
-Nodes (23): 8.1 评估架构, 8.2.1 测试集设计（50 题）, 8.2.2 Baseline 对比, 8.2 多跳推理准确率, 8.3.1 测试集设计（20 条路径）, 8.3.2 评分维度与 rubric, 8.3 学习路径质量, 8.4.1 测评方法 (+15 more)
+Cohesion: 0.12
+Nodes (17): 8.1 评估架构, 8.2.1 测试集设计（50 题）, 8.2.2 Baseline 对比, 8.2 多跳推理准确率, 8.4.1 测评方法, 8.4.2 评分维度, 8.4.3 测试题目分布（30 题）, 8.4 上下文注入质量 (+9 more)
 
 ### Community 47 - "35. 设计系统"
 Cohesion: 0.09
@@ -427,9 +453,9 @@ Nodes (17): 2.1 选型方法：自研化学基准实测, 2.2 实测结果, 2.3 �
 Cohesion: 0.12
 Nodes (15): 1. Brand & information sources, 2. Color tokens (exact values), 3. Typography, 4. Spacing, radius, shadow, 5. Components, 6. Layout & breakpoints, 7. Chemistry-specific UI, 8. Quick checklist before shipping UI (+7 more)
 
-### Community 54 - "二、文档目录"
-Cohesion: 0.14
-Nodes (13): 19. 产品设计总览 — ChemAI（智辅化学）, 一、产品设计矩阵, 三、设计递进关系, 二、文档目录, 四、与 PRD 的关系, 第一层：总览与结构, 第七层：技术设计, 第三层：核心业务系统 (+5 more)
+### Community 54 - "identity/models.py"
+Cohesion: 0.15
+Nodes (37): hash_password(), Account, Parent, Identity models — Account holds credentials only., Student, StudentParentBinding, Teacher, TeacherApplication (+29 more)
 
 ### Community 55 - "Sections"
 Cohesion: 0.33
@@ -475,9 +501,9 @@ Nodes (11): 7.1 工具总览, 7.2.1 输入规范, 7.2.2 内部执行流程, 7.2.
 Cohesion: 0.20
 Nodes (10): 27. 自适应练习引擎设计, 4.1 批次限制, 不在范围内的功能, 五、闭环逻辑, 六、Agent 工具集成, 关联文档, 关键闭环时间点, 四、出题参数计算详细流程 (+2 more)
 
-### Community 66 - "七、错题强化训练子系统"
-Cohesion: 0.20
-Nodes (10): 7.1 系统定位, 7.2 核心服务, 7.3 数据模型（训练会话）, 7.4 错题列表获取, 7.5 变式题生成, 7.6 训练流程, 7.7 API 端点汇总, 7.8 "标记已掌握"功能 (+2 more)
+### Community 66 - "28. 间隔复习与错题强化训练系统设计"
+Cohesion: 0.05
+Nodes (38): 1.2 设计目标, 1.3 核心指标, 28. 间隔复习与错题强化训练系统设计, 2.1 级别定义, 2.2 设计原理, 2.3 首次创建时的行为, 3.1 数据模型, 3.2 状态迁移图 (+30 more)
 
 ### Community 67 - "五、自校正检索循环"
 Cohesion: 0.20
@@ -488,8 +514,8 @@ Cohesion: 0.22
 Nodes (8): Agent concepts · Agent 概念, ChemAI（智辅化学）, Core entities · 核心实体, Diagnosis concepts · 诊断概念, Learning concepts · 学习概念, OCR concepts · OCR 概念, Questions & exams · 题目与考试, Safety & product boundaries · 安全与产品边界
 
 ### Community 69 - "24. AI出题与题库管理系统设计"
-Cohesion: 0.22
-Nodes (9): 10.1 Word导出, 10.2 HTML报告生成, 12.1 关键设计决策, 13.2 约束与限制, 24. AI出题与题库管理系统设计, 不在范围内的功能, 十、试卷导出服务, 十二、设计决策与约束 (+1 more)
+Cohesion: 0.15
+Nodes (13): 10.1 Word导出, 10.2 HTML报告生成, 12.1 关键设计决策, 13.2 约束与限制, 14.1 目录结构设计, 14.2 加载流程, 14.3 文件加载逻辑, 24. AI出题与题库管理系统设计 (+5 more)
 
 ### Community 70 - "GLOSSARY.md Format"
 Cohesion: 0.50
@@ -527,9 +553,9 @@ Nodes (9): 5.1 审核内容, 5.2.1 元素符号格式, 5.2.2 下标数字格式,
 Cohesion: 0.22
 Nodes (9): 26. 错题诊断与障碍分类系统设计, 6.1 三级置信度体系, 6.2 置信度的聚合计算, 不在范围内的功能, 六、置信度分级与处理策略, 关联文档, 十二、Agent 工具集成, 十四、未来迭代方向 (+1 more)
 
-### Community 102 - "40. Agentic GraphRAG 知识系统设计"
-Cohesion: 0.22
-Nodes (9): 1.1 当前 Vector RAG 流程与四个盲区, 1.2 Agentic GraphRAG 的变革, 1.3 在 ChemAI 架构中的位置, 1.4 设计目标, 3.1 三路径架构, 3.2 实体名三级匹配, 40. Agentic GraphRAG 知识系统设计, 一、系统定位：从 Vector RAG 到 Agentic GraphRAG (+1 more)
+### Community 102 - "一、系统定位：从 Vector RAG 到 Agentic GraphRAG"
+Cohesion: 0.40
+Nodes (5): 1.1 当前 Vector RAG 流程与四个盲区, 1.2 Agentic GraphRAG 的变革, 1.3 在 ChemAI 架构中的位置, 1.4 设计目标, 一、系统定位：从 Vector RAG 到 Agentic GraphRAG
 
 ### Community 103 - "系统架构图 — ChemAI 智辅化学"
 Cohesion: 0.22
@@ -539,13 +565,13 @@ Nodes (8): 一、系统分层架构, 三、端到端数据流, 二、Agent 推�
 Cohesion: 0.25
 Nodes (8): 5.1 调用接口, 5.2 输入结构, 5.3 System Prompt, 5.4 User Prompt 模板, 5.5 输出格式规范, 5.6 调用参数, 5.7 结果解析, 五、LLM 诊断 Prompt 设计
 
-### Community 105 - "三、自适应策略矩阵"
-Cohesion: 0.25
-Nodes (8): 3.1 策略总表, 3.2.1 全题型 x 全障碍类型设计, 3.2 题型对应关系, 3.3 策略实现计划, concept（概念理解障碍）, expression（表述障碍）, reading（审题障碍）, 三、自适应策略矩阵
+### Community 105 - "deps.py"
+Cohesion: 0.10
+Nodes (28): ocr_ping(), get, OCR API stub — authenticated, not whitelisted., ApplicationCreate, approve(), ApproveBody, create_application(), BaseModel (+20 more)
 
-### Community 106 - "七、练习效果追踪"
-Cohesion: 0.25
-Nodes (8): 7.1 API 端点, 7.2 请求参数, 7.3 响应结构, 7.4 计算逻辑, 7.5 效果判断标准, 7.6 局限性与改进方向, 7.7 练习任务与提交 API Schema, 七、练习效果追踪
+### Community 106 - "auth.py"
+Cohesion: 0.24
+Nodes (15): auth_login(), auth_refresh(), auth_register_student(), auth_register_teacher(), LoginBody, BaseModel, post, Session (+7 more)
 
 ### Community 107 - "4.2 四个 Persona 详情"
 Cohesion: 0.25
@@ -579,9 +605,9 @@ Nodes (7): 4.1.1 气体逸出规则, 4.1.2 沉淀生成规则, 4.1.3 氧化还�
 Cohesion: 0.29
 Nodes (7): 4.1 设计原则, 4.2 关键词规则库, 4.3 规则引擎的局限性, 四、规则引擎设计, 审题障碍型关键词, 概念理解型关键词, 表述障碍型关键词
 
-### Community 115 - "28. 间隔复习与错题强化训练系统设计"
-Cohesion: 0.29
-Nodes (7): 28. 间隔复习与错题强化训练系统设计, 不在范围内的功能, 关联文档, 十、工程设计参数, 十一、系统集成边界, 安全与权限, 错误处理
+### Community 115 - "Decisions"
+Cohesion: 0.10
+Nodes (19): Context, D1 — Role modeling: top-level four + Teacher sub-role, D2 — Parent credentials on Account only, D3 — JWT via python-jose HS256, D4 — Three-layer auth + identity reload, D4b — Per-request role reload (NEW), D5 — Permission matrix encoding, D6 — Persistence and migrations (+11 more)
 
 ### Community 116 - "九、记忆管理"
 Cohesion: 0.29
@@ -615,21 +641,21 @@ Nodes (6): 3.1 14 条件关键词规则库, 3.2 反应类型-条件映射表, 3.
 Cohesion: 0.33
 Nodes (6): 10.1 单次考试的班级聚合, 10.2 班级整体统计, 10.3 知识点维度的障碍分析, 10.4 学生诊断历史, 10.5 干预建议字典, 十、班级障碍分布聚合
 
-### Community 124 - "二、ZPD 模型设计"
-Cohesion: 0.33
-Nodes (6): 2.1 输入参数, 2.2 ZPD 难度计算, 2.3 薄弱知识点提取, 2.4 主导障碍类型识别, 2.5 输出参数, 二、ZPD 模型设计
+### Community 124 - "ADDED Requirements"
+Cohesion: 0.11
+Nodes (17): ADDED Requirements, Purpose, Requirement: Parent-student binding via code, Requirement: Teacher onboarding approval creates identity, Requirement: Teacher sub-roles refine staff authority, Requirement: Top-level session roles are four values, Requirement: Unified Account holds credentials, Scenario: Account links one role entity (+9 more)
 
-### Community 125 - "八、前端学生练习页"
-Cohesion: 0.33
-Nodes (6): 8.1 页面概述, 8.2 页面状态机, 8.3 页面组件, 8.4 数据流, 8.5 关键交互细节, 八、前端学生练习页
+### Community 125 - "api/parent.py"
+Cohesion: 0.23
+Nodes (16): BindBody, parent_bind(), parent_child(), parent_login_route(), parent_register_route(), ParentLoginBody, ParentRegisterBody, BaseModel (+8 more)
 
-### Community 126 - "八、前端设计"
-Cohesion: 0.33
-Nodes (6): 8.1 错题本页面（错题本页面）, 8.2 复习中心页面（复习中心页面）, 8.3 预期交互流程（含待实现部分）, 8.4 CSS 设计系统（错题本 & 复习中心）, 8.5 两个系统的 UI 差异, 八、前端设计
+### Community 126 - "Requirements"
+Cohesion: 0.11
+Nodes (17): account-identity Specification, Purpose, Requirement: Parent-student binding via code, Requirement: Teacher onboarding approval creates identity, Requirement: Teacher sub-roles refine staff authority, Requirement: Top-level session roles are four values, Requirement: Unified Account holds credentials, Requirements (+9 more)
 
-### Community 127 - "5.4 Critic Node：子图完备性评估"
-Cohesion: 0.33
-Nodes (6): 5.4.1 维度一：拓扑完备性（Topological Completeness）, 5.4.2 维度二：关系充足性（Relational Sufficiency）, 5.4.3 维度三：深度充足性（Depth Adequacy）, 5.4.4 Critic Node LLM Prompt 模板, 5.4.5 Critic Node 输出示例, 5.4 Critic Node：子图完备性评估
+### Community 127 - "ADDED Requirements"
+Cohesion: 0.12
+Nodes (15): ADDED Requirements, Purpose, Requirement: Auth middleware whitelist is infrastructure-only, Requirement: JWT access and refresh tokens, Requirement: Resource-action permission matrix, Requirement: Stateless session logout, Scenario: Access token refresh, Scenario: Client logout (+7 more)
 
 ### Community 128 - "十、设计决策（着重消化-真实设计过程中的一些真实决策）"
 Cohesion: 0.40
@@ -652,8 +678,8 @@ Cohesion: 0.40
 Nodes (5): 4.1 变体生成流程, 4.2 参数说明, 4.3 变体策略, 4.4 变体题响应标识, 四、变体题生成逻辑
 
 ### Community 133 - "五、题库管理系统"
-Cohesion: 0.40
-Nodes (5): 5.1 两级数据结构, 5.2 数据模型, 5.3 API端点, 5.4 Agent工具集成, 五、题库管理系统
+Cohesion: 0.50
+Nodes (4): 5.1 两级数据结构, 5.2 数据模型, 5.3 API端点, 五、题库管理系统
 
 ### Community 134 - "六、考试生命周期"
 Cohesion: 0.40
@@ -683,17 +709,17 @@ Nodes (5): 1.1 核心差异化价值, 1.2 设计目标, 1.3 核心指标, 1.4 �
 Cohesion: 0.40
 Nodes (5): 3.1 总体架构（混合型）, 3.2 实际 API 调用路径, 3.3 诊断触发时机, 3.4 API 接口Schema, 三、诊断流程
 
-### Community 141 - "三、ReviewTask 状态机"
-Cohesion: 0.40
-Nodes (5): 3.1 数据模型, 3.2 状态迁移图, 3.3 三个状态的含义, 3.4 到期任务的查询逻辑, 三、ReviewTask 状态机
+### Community 141 - "Requirements"
+Cohesion: 0.12
+Nodes (15): auth-rbac Specification, Purpose, Requirement: Auth middleware whitelist is infrastructure-only, Requirement: JWT access and refresh tokens, Requirement: Resource-action permission matrix, Requirement: Stateless session logout, Requirements, Scenario: Access token refresh (+7 more)
 
-### Community 142 - "四、升降级规则"
-Cohesion: 0.40
-Nodes (5): 4.1 规则总表, 4.2 升降级判定逻辑, 4.3 实际场景推演, 4.4 复习历史记录, 四、升降级规则
+### Community 142 - "ADDED Requirements"
+Cohesion: 0.17
+Nodes (11): ADDED Requirements, Purpose, Requirement: Organization hierarchy, Requirement: School-scoped data isolation, Requirement: Teacher class assignment, Scenario: Admin may manage schools, Scenario: Assigned class readable, Scenario: Class belongs to school via grade (+3 more)
 
-### Community 143 - "九、每日练习自动推送调度器"
-Cohesion: 0.40
-Nodes (5): 9.1 调度器设计, 9.2 每日练习调度任务, 9.3 每日练习创建逻辑, 9.4 障碍类型映射, 九、每日练习自动推送调度器
+### Community 143 - "Base"
+Cohesion: 0.09
+Nodes (44): Base, GradingTask, OCR grading persistence models., StudentSubmission, UploadSession, BarrierConfig, ExamRecord, KnowledgePoint (+36 more)
 
 ### Community 144 - "二十一、前端 SSE 客户端处理"
 Cohesion: 0.40
@@ -735,13 +761,13 @@ Nodes (5): 年级基准线, 年级趋势对比折线图, 班级/年级对比, �
 Cohesion: 0.40
 Nodes (5): 2.1 GraphAgentState 扩展, 2.2 Graph Researcher 节点, 2.3 Query Router, 2.4 Graph 工具集成, 二、Agent-Graph 交互架构
 
-### Community 154 - "四、知识子图 -> Prompt 上下文注入"
-Cohesion: 0.40
-Nodes (5): 4.1 四层结构化注入, 4.2 学生掌握度感知裁剪, 4.3 Persona 感知注入, 4.4 Token 预算, 四、知识子图 -> Prompt 上下文注入
+### Community 154 - "40. Agentic GraphRAG 知识系统设计"
+Cohesion: 0.22
+Nodes (9): 3.1 三路径架构, 3.2 实体名三级匹配, 40. Agentic GraphRAG 知识系统设计, 4.1 四层结构化注入, 4.2 学生掌握度感知裁剪, 4.3 Persona 感知注入, 4.4 Token 预算, 三、混合检索策略：Vector + Graph 双引擎 (+1 more)
 
-### Community 155 - "5.5 Supplement Retrieval：策略化补充检索"
-Cohesion: 0.40
-Nodes (5): 5.5.1 策略一：缺失前置依赖 (missing_type = "prerequisite"), 5.5.2 策略二：缺失横向关联 (missing_type = "related"), 5.5.3 策略三：缺失典型反应 (missing_type = "example"), 5.5.4 策略四：深度不足 (missing_type = "depth"), 5.5 Supplement Retrieval：策略化补充检索
+### Community 155 - "Requirements"
+Cohesion: 0.17
+Nodes (11): Purpose, Requirement: Organization hierarchy, Requirement: School-scoped data isolation, Requirement: Teacher class assignment, Requirements, Scenario: Admin may manage schools, Scenario: Assigned class readable, Scenario: Class belongs to school via grade (+3 more)
 
 ### Community 156 - "7.3 get_learning_path"
 Cohesion: 0.40
@@ -759,9 +785,9 @@ Nodes (4): 1.1 在整体架构中的位置, 1.2 设计目标, 1.3 核心指标�
 Cohesion: 0.50
 Nodes (4): 3.1 状态转移图, 3.2 状态详解, 3.3 UploadSession 实体, 三、UploadSession 状态机
 
-### Community 160 - "十三、真题库服务加载策略"
-Cohesion: 0.50
-Nodes (4): 14.1 目录结构设计, 14.2 加载流程, 14.3 文件加载逻辑, 十三、真题库服务加载策略
+### Community 160 - "ADDED Requirements"
+Cohesion: 0.20
+Nodes (9): ADDED Requirements, Purpose, Requirement: OCR API paths are authenticated, Requirement: Submission and grading task link exam context, Requirement: Upload session tracks sheet batches, Scenario: OCR without token, Scenario: Session moves to processing, Scenario: Submission cannot cross schools (+1 more)
 
 ### Community 161 - "一、系统定位与设计目标"
 Cohesion: 0.50
@@ -799,29 +825,29 @@ Nodes (4): 7.1 数据模型, 7.2 设计意图, 7.3 API 接口, 七、BarrierConf
 Cohesion: 0.50
 Nodes (4): 8.1 设计原则, 8.2 API 接口, 8.3 覆盖的后续影响, 八、教师覆盖机制
 
-### Community 170 - "接口说明"
-Cohesion: 0.50
-Nodes (4): barrier_type 更新时机, 与 Agent 诊断工具的交互, 接口说明, 诊断结果如何触发练习参数计算
+### Community 170 - "ADDED Requirements"
+Cohesion: 0.20
+Nodes (9): ADDED Requirements, Purpose, Requirement: Exam and question belong to class scope, Requirement: Review and warning attach to student, Requirement: Student answers link student question and exam, Scenario: Answer recorded, Scenario: Exam created for a class, Scenario: Parent cannot read unrelated review tasks (+1 more)
 
-### Community 171 - "效果追踪升级设计"
-Cohesion: 0.50
-Nodes (4): ZPD 难度档位流转图, 效果追踪升级设计, 知识点粒度追踪, 练习时间序列分析
+### Community 171 - "Requirements"
+Cohesion: 0.20
+Nodes (9): ocr-data-model Specification, Purpose, Requirement: OCR API paths are authenticated, Requirement: Submission and grading task link exam context, Requirement: Upload session tracks sheet batches, Requirements, Scenario: OCR without token, Scenario: Session moves to processing (+1 more)
 
-### Community 172 - "设计决策"
-Cohesion: 0.50
-Nodes (4): 决策一：ZPD 窗口 = 30 题（而非 50 或 10）, 决策三：批次限制 = 5 名学生, 决策二：冷启动默认 = medium（而非 easy）, 设计决策
+### Community 172 - "Requirements"
+Cohesion: 0.20
+Nodes (9): Purpose, Requirement: Exam and question belong to class scope, Requirement: Review and warning attach to student, Requirement: Student answers link student question and exam, Requirements, Scenario: Answer recorded, Scenario: Exam created for a class, Scenario: Parent cannot read unrelated review tasks (+1 more)
 
-### Community 173 - "二、艾宾浩斯 6 级掌握度模型"
-Cohesion: 0.50
-Nodes (4): 2.1 级别定义, 2.2 设计原理, 2.3 首次创建时的行为, 二、艾宾浩斯 6 级掌握度模型
+### Community 173 - "ADR-0013: Auth stack, four-role RBAC, and domain package layout"
+Cohesion: 0.33
+Nodes (5): ADR-0013: Auth stack, four-role RBAC, and domain package layout, Consequences, Context, Decision, Status
 
-### Community 174 - "五、同步机制"
-Cohesion: 0.50
-Nodes (4): 5.1 自动同步路径, 5.2 自动同步触发点, 5.3 去重保证, 五、同步机制
+### Community 174 - "db.py"
+Cohesion: 0.09
+Nodes (25): get_url(), run_migrations_offline(), run_migrations_online(), get_settings(), Application settings., _make_engine(), SQLAlchemy engine / session — SQLite WAL (dev)., Domain packages: identity, org, teaching, ocr. (+17 more)
 
-### Community 175 - "六、到期复习与用户反馈"
-Cohesion: 0.50
-Nodes (4): 6.1 到期判断, 6.2 学生端提示, 6.3 完成复习后的反馈, 六、到期复习与用户反馈
+### Community 175 - "Tasks"
+Cohesion: 0.22
+Nodes (8): 1. Persistence foundation, 2. Identity and organization models, 3. Teaching and OCR models, 5. Auth API and services, 6. App wiring and docs, 7. Integration smoke, Tasks, Workflow follow-up
 
 ### Community 176 - "十一、错误处理"
 Cohesion: 0.50
@@ -875,13 +901,13 @@ Nodes (3): 9.1 答题卡识别页面 -- 答题卡识别主界面, 9.2 答题卡�
 Cohesion: 0.67
 Nodes (3): 9.1 完整时序, 9.2 关键实现细节, 九、数据写入链路
 
-### Community 189 - "一、系统定位"
-Cohesion: 0.67
-Nodes (3): 1.2 设计目标, 1.3 核心指标, 一、系统定位
+### Community 189 - "三、自适应策略矩阵"
+Cohesion: 0.25
+Nodes (8): 3.1 策略总表, 3.2.1 全题型 x 全障碍类型设计, 3.2 题型对应关系, 3.3 策略实现计划, concept（概念理解障碍）, expression（表述障碍）, reading（审题障碍）, 三、自适应策略矩阵
 
-### Community 190 - "一、系统定位"
-Cohesion: 0.67
-Nodes (3): 1.2 设计目标, 1.3 核心指标, 一、系统定位
+### Community 190 - "七、练习效果追踪"
+Cohesion: 0.25
+Nodes (8): 7.1 API 端点, 7.2 请求参数, 7.3 响应结构, 7.4 计算逻辑, 7.5 效果判断标准, 7.6 局限性与改进方向, 7.7 练习任务与提交 API Schema, 七、练习效果追踪
 
 ### Community 191 - "十三、SSE 事件协议"
 Cohesion: 0.67
@@ -899,25 +925,105 @@ Nodes (3): 20.1 目录结构, 20.2 与 Agent 工具的关系, 二十、chem_skil
 Cohesion: 0.67
 Nodes (3): 22.1 工厂定义, 22.2 与 SSE 去重的配合, 二十二、逻辑 工厂模式
 
+### Community 207 - "Proposal"
+Cohesion: 0.25
+Nodes (7): Capabilities, Impact, Modified Capabilities, New Capabilities, Proposal, What Changes, Why
+
+### Community 210 - "二、ZPD 模型设计"
+Cohesion: 0.33
+Nodes (6): 2.1 输入参数, 2.2 ZPD 难度计算, 2.3 薄弱知识点提取, 2.4 主导障碍类型识别, 2.5 输出参数, 二、ZPD 模型设计
+
+### Community 214 - "equation_audit.py"
+Cohesion: 0.07
+Nodes (49): audit_equation_route(), AuditBody, BaseModel, post, Question routes — audit API (generate/import deferred)., audit_equation_report(), Any, Orchestrate chem_audit for HTTP / tools. (+41 more)
+
+### Community 215 - "auth_service.py"
+Cohesion: 0.16
+Nodes (25): create_access_token(), create_refresh_token(), decode_token(), parse_access_token(), parse_refresh_token(), Any, Exception, Password hashing and JWT helpers (python-jose). (+17 more)
+
+### Community 216 - "ADDED Requirements"
+Cohesion: 0.07
+Nodes (26): ADDED Requirements, Purpose, Requirement: Audit Overall has two values, Requirement: Authenticated composite audit API, Requirement: Dimension warnings do not alone block, Requirement: Four-dimension equation review is mandatory, Requirement: Hazard and balance rules are deterministic, Requirement: In-request audit workflow states (+18 more)
+
+### Community 220 - "middleware.py"
+Cohesion: 0.20
+Nodes (9): AuthMiddleware, _is_whitelisted(), HTTP middleware: JWT required except infrastructure whitelist., BaseHTTPMiddleware, Request, Response, starlette_middleware_base, starlette_requests (+1 more)
+
+### Community 242 - "二、文档目录"
+Cohesion: 0.14
+Nodes (13): 19. 产品设计总览 — ChemAI（智辅化学）, 一、产品设计矩阵, 三、设计递进关系, 二、文档目录, 四、与 PRD 的关系, 第一层：总览与结构, 第七层：技术设计, 第三层：核心业务系统 (+5 more)
+
+### Community 243 - "20. 信息架构与导航设计 — ChemAI（智辅化学）"
+Cohesion: 0.18
+Nodes (8): 20. 信息架构与导航设计 — ChemAI（智辅化学）, 3.1 路由策略, 3.2 Agent 驱动的页面导航, 一、三端角色架构总览, 三、导航机制, 二、完整页面树, 六、前端 JS 模块地图, 四、教师子角色菜单差异
+
+### Community 244 - "八、前端学生练习页"
+Cohesion: 0.33
+Nodes (6): 8.1 页面概述, 8.2 页面状态机, 8.3 页面组件, 8.4 数据流, 8.5 关键交互细节, 八、前端学生练习页
+
+### Community 245 - "5.4 Critic Node：子图完备性评估"
+Cohesion: 0.33
+Nodes (6): 5.4.1 维度一：拓扑完备性（Topological Completeness）, 5.4.2 维度二：关系充足性（Relational Sufficiency）, 5.4.3 维度三：深度充足性（Depth Adequacy）, 5.4.4 Critic Node LLM Prompt 模板, 5.4.5 Critic Node 输出示例, 5.4 Critic Node：子图完备性评估
+
+### Community 246 - "5.5 Supplement Retrieval：策略化补充检索"
+Cohesion: 0.40
+Nodes (5): 5.5.1 策略一：缺失前置依赖 (missing_type = "prerequisite"), 5.5.2 策略二：缺失横向关联 (missing_type = "related"), 5.5.3 策略三：缺失典型反应 (missing_type = "example"), 5.5.4 策略四：深度不足 (missing_type = "depth"), 5.5 Supplement Retrieval：策略化补充检索
+
+### Community 247 - "接口说明"
+Cohesion: 0.50
+Nodes (4): barrier_type 更新时机, 与 Agent 诊断工具的交互, 接口说明, 诊断结果如何触发练习参数计算
+
+### Community 248 - "效果追踪升级设计"
+Cohesion: 0.50
+Nodes (4): ZPD 难度档位流转图, 效果追踪升级设计, 知识点粒度追踪, 练习时间序列分析
+
+### Community 249 - "设计决策"
+Cohesion: 0.50
+Nodes (4): 决策一：ZPD 窗口 = 30 题（而非 50 或 10）, 决策三：批次限制 = 5 名学生, 决策二：冷启动默认 = medium（而非 easy）, 设计决策
+
+### Community 250 - "一、系统定位"
+Cohesion: 0.67
+Nodes (3): 1.2 设计目标, 1.3 核心指标, 一、系统定位
+
+### Community 252 - "5.1 教师端"
+Cohesion: 0.22
+Nodes (9): 5.1 教师端, 5.2 学生端（移动端 430px 视口）, 5.3 家长端（移动端 430px 视口）, AI Agent 对话主面板, 五、各页面组件清单与数据依赖, 学生管理, 班级学情面板, 考试工作台 (+1 more)
+
+### Community 253 - "Design"
+Cohesion: 0.25
+Nodes (7): Context, Decisions, Design, Goals / Non-Goals, Migration Plan, Open Questions, Risks / Trade-offs
+
+### Community 255 - "Tasks"
+Cohesion: 0.29
+Nodes (6): 1. chem_audit engine core, 2. Balance red-line suite (86), 3. Service + HTTP API, 4. Integration smoke, Tasks, Workflow follow-up
+
+### Community 256 - "8.3 学习路径质量"
+Cohesion: 0.67
+Nodes (3): 8.3.1 测试集设计（20 条路径）, 8.3.2 评分维度与 rubric, 8.3 学习路径质量
+
+### Community 257 - "8.5 检索延迟"
+Cohesion: 0.67
+Nodes (3): 8.5.1 Benchmark 设计, 8.5.2 Benchmark 实施方法, 8.5 检索延迟
+
 ## Knowledge Gaps
-- **1238 isolated node(s):** `block-dangerous-git.sh script`, `The five options`, `The tree`, `Primary and secondary sources`, `These are judgement calls` (+1233 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1347 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **75 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **1347 isolated node(s):** `block-dangerous-git.sh script`, `The five options`, `The tree`, `Primary and secondary sources`, `These are judgement calls` (+1342 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1554 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **69 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `40. Agentic GraphRAG 知识系统设计` connect `40. Agentic GraphRAG 知识系统设计` to `七、Agent 工具设计`, `六、知识图谱构建`, `五、自校正检索循环`, `八、评估与验证`, `29-Agent对话系统设计.md`, `二、Agent-Graph 交互架构`, `四、知识子图 -> Prompt 上下文注入`?**
-  _High betweenness centrality (0.054) - this node is a cross-community bridge._
+- **Why does `24. AI出题与题库管理系统设计` connect `24. AI出题与题库管理系统设计` to `一、系统定位与设计目标`, `九、知识图谱`, `十一、Agent 工具集成`, `十五、向量检索服务两层检索设计`, `五、题库管理系统`, `六、考试生命周期`, `四、变体题生成逻辑`, `二、出题工作台架构`, `Mode 1: AI 生成`, `29-Agent对话系统设计.md`, `七、历年真题库`, `八、向量检索架构`, `十六、LLM 服务能力总览`?**
+  _High betweenness centrality (0.073) - this node is a cross-community bridge._
 - **Why does `29. Agent 对话系统设计` connect `29. Agent 对话系统设计` to `十五、依赖注入容器`, `二十、chem_skills 目录设计`, `二十二、逻辑 工厂模式`, `4.2 四个 Persona 详情`, `二十一、前端 SSE 客户端处理`, `五、Guard 护栏层`, `六、Gateway 意图分类器`, `29-Agent对话系统设计.md`, `九、记忆管理`, `二、架构演进：v1 → v2`, `七、规划系统（Planner）`, `八、上下文管理`, `十一、错误处理`, `十九、Agent 对话管理 CRUD`, `十二、MCP 工具服务器`, `十四、LLM Provider 多路回退`, `三、工具完整目录`, `十三、SSE 事件协议`?**
-  _High betweenness centrality (0.048) - this node is a cross-community bridge._
-- **Why does `24. AI出题与题库管理系统设计` connect `24. AI出题与题库管理系统设计` to `十三、真题库服务加载策略`, `一、系统定位与设计目标`, `九、知识图谱`, `十一、Agent 工具集成`, `十五、向量检索服务两层检索设计`, `五、题库管理系统`, `六、考试生命周期`, `四、变体题生成逻辑`, `二、出题工作台架构`, `Mode 1: AI 生成`, `29-Agent对话系统设计.md`, `七、历年真题库`, `八、向量检索架构`, `十六、LLM 服务能力总览`?**
-  _High betweenness centrality (0.039) - this node is a cross-community bridge._
-- **What connects `block-dangerous-git.sh script`, `The five options`, `The tree` to the rest of the system?**
-  _1238 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `32. 家长端与通知系统设计` be split into smaller, more focused modules?**
-  _Cohesion score 0.05 - nodes in this community are weakly interconnected._
-- **Should `Issue tracker: GitHub` be split into smaller, more focused modules?**
-  _Cohesion score 0.05555555555555555 - nodes in this community are weakly interconnected._
-- **Should `二、端点全景矩阵` be split into smaller, more focused modules?**
-  _Cohesion score 0.05 - nodes in this community are weakly interconnected._
+  _High betweenness centrality (0.055) - this node is a cross-community bridge._
+- **Why does `40. Agentic GraphRAG 知识系统设计` connect `40. Agentic GraphRAG 知识系统设计` to `七、Agent 工具设计`, `六、知识图谱构建`, `五、自校正检索循环`, `一、系统定位：从 Vector RAG 到 Agentic GraphRAG`, `八、评估与验证`, `29-Agent对话系统设计.md`, `二、Agent-Graph 交互架构`?**
+  _High betweenness centrality (0.055) - this node is a cross-community bridge._
+- **Are the 2 inferred relationships involving `Base` (e.g. with `db_engine()` and `test_db_session_opens()`) actually correct?**
+  _`Base` has 2 INFERRED edges - model-reasoned connections that need verification._
+- **Are the 6 inferred relationships involving `Account` (e.g. with `get_current_user()` and `login()`) actually correct?**
+  _`Account` has 6 INFERRED edges - model-reasoned connections that need verification._
+- **Are the 9 inferred relationships involving `AuthError` (e.g. with `auth_login()` and `auth_refresh()`) actually correct?**
+  _`AuthError` has 9 INFERRED edges - model-reasoned connections that need verification._
+- **Are the 6 inferred relationships involving `Student` (e.g. with `parent_child()` and `Class`) actually correct?**
+  _`Student` has 6 INFERRED edges - model-reasoned connections that need verification._
