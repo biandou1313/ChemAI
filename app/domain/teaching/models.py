@@ -38,6 +38,7 @@ class ExamRecord(Base):
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     class_id: Mapped[int] = mapped_column(ForeignKey("classes.id"), nullable=False, index=True)
+    teacher_id: Mapped[int | None] = mapped_column(ForeignKey("teachers.id"), index=True)
     title: Mapped[str] = mapped_column(String(128), nullable=False)
     exam_type: Mapped[str] = mapped_column(String(32), default="practice")  # monthly|practice|homework
     exam_date: Mapped[date | None] = mapped_column(Date)
@@ -45,6 +46,8 @@ class ExamRecord(Base):
     avg_score: Mapped[float | None] = mapped_column(Float)
     wrong_stats_json: Mapped[str | None] = mapped_column(Text)
     status: Mapped[str] = mapped_column(String(32), default="Draft")
+    published_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    question_count: Mapped[int] = mapped_column(Integer, default=0)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
 
 
@@ -60,7 +63,7 @@ class Question(Base):
     knowledge_point_id: Mapped[int | None] = mapped_column(ForeignKey("knowledge_points.id"))
     difficulty: Mapped[str] = mapped_column(String(32), default="medium")
     source: Mapped[str] = mapped_column(String(32), default="manual")
-    audit_status: Mapped[str] = mapped_column(String(32), default="passed")
+    audit_status: Mapped[str] = mapped_column(String(32), default="pending")
     audit_report_json: Mapped[str | None] = mapped_column(Text)
 
 
@@ -108,10 +111,14 @@ class QuestionSet(Base):
     __tablename__ = "question_sets"
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    teacher_id: Mapped[int | None] = mapped_column(ForeignKey("teachers.id"), index=True)
     name: Mapped[str] = mapped_column(String(128), nullable=False)
     region: Mapped[str | None] = mapped_column(String(64))
     year: Mapped[int | None] = mapped_column(Integer)
     source_note: Mapped[str | None] = mapped_column(String(256))
+    description: Mapped[str | None] = mapped_column(Text)
+    is_system_preset: Mapped[bool] = mapped_column(default=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
 
 
 class QuestionSetItem(Base):
@@ -121,3 +128,4 @@ class QuestionSetItem(Base):
     question_set_id: Mapped[int] = mapped_column(ForeignKey("question_sets.id"), nullable=False, index=True)
     question_id: Mapped[int] = mapped_column(ForeignKey("questions.id"), nullable=False, index=True)
     sort_order: Mapped[int] = mapped_column(Integer, default=0)
+    joined_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())

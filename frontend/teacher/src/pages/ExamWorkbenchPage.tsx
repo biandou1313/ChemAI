@@ -10,7 +10,9 @@ import {
   message,
 } from 'antd'
 import { useCallback, useMemo, useState } from 'react'
+import { BankTab } from '../components/workbench/BankTab'
 import { EmptyState } from '../components/workbench/EmptyState'
+import { ExamsTab } from '../components/workbench/ExamsTab'
 import { QuestionCard } from '../components/workbench/QuestionCard'
 import {
   FIXTURE_QUESTIONS,
@@ -176,10 +178,11 @@ export function ExamWorkbenchPage() {
         children: (
           <div>
             <div className="demo-banner">
-              演示模式：AI 出题 / 题库 / 真题 / 考试写路径尚未接通后端。生成将插入本地演示数据
+              演示模式：AI 出题 / OCR / 真题库仍未接通。生成仍插入本地演示数据。「题库管理」「考试列表」已对接
+              /api/exam-bank 与 /api/exam
               {demoTokenPresent
-                ? '；已检测到 demo token，可试用「审核演示」。'
-                : '；配置 VITE_DEMO_TOKEN 后可调用真实审核 API。'}
+                ? '；已检测到 demo token。'
+                : '；请配置 VITE_DEMO_TOKEN 或 localStorage chemai_demo_token。'}
             </div>
 
             <div className="src-mode-bar mb-4">
@@ -393,12 +396,7 @@ export function ExamWorkbenchPage() {
       {
         key: 'bank',
         label: '题库管理',
-        children: (
-          <EmptyState
-            title="题库尚未接通"
-            description="请先在「出题工作台」生成或录入题目；题库文件夹 API（exam-bank）就绪后可在此浏览与批量操作。"
-          />
-        ),
+        children: <BankTab />,
       },
       {
         key: 'history',
@@ -413,12 +411,7 @@ export function ExamWorkbenchPage() {
       {
         key: 'exams',
         label: '考试列表',
-        children: (
-          <EmptyState
-            title="暂无考试"
-            description="考试创建/发布 API 就绪后，可在此创建考试并从题库或真题库选题加入。"
-          />
-        ),
+        children: <ExamsTab />,
       },
     ],
     [

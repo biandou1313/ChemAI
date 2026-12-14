@@ -39,9 +39,23 @@ def test_upgrade_head_and_downgrade(tmp_path, monkeypatch):
 
     with engine.connect() as conn:
         ver = conn.execute(text("SELECT version_num FROM alembic_version")).scalar()
-    assert ver == "0002_teaching_ocr"
+    assert ver == "0003_exam_bank_lifecycle"
 
-    command.downgrade(cfg, "-1")
+    with engine.connect() as conn:
+        cols = {c["name"] for c in inspect(engine).get_columns("exam_records")}
+        assert "teacher_id" in cols
+        assert "published_at" in cols
+        assert "question_count" in cols
+        qs_cols = {c["name"] for c in inspect(engine).get_columns("question_sets")}
+        assert "teacher_id" in qs_cols
+        assert "is_system_preset" in qs_cols
+
+    command.downgrade(cfg, "0002_teaching_ocr")
+    with engine.connect() as conn:
+        ver_mid = conn.execute(text("SELECT version_num FROM alembic_version")).scalar()
+    assert ver_mid == "0002_teaching_ocr"
+
+    command.downgrade(cfg, "0001_identity_org")
     tables_after = set(inspect(engine).get_table_names())
     assert "exam_records" not in tables_after
     assert "accounts" in tables_after

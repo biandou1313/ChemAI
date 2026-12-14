@@ -62,3 +62,17 @@ def test_teacher_overlays():
     )
     assert not has_permission(top_role=ROLE_STUDENT, resource="exam", action="create")
     assert has_permission(top_role=ROLE_PARENT, resource="report", action="read")
+
+
+def test_exam_bank_and_publish_permissions():
+    assert has_permission(top_role=ROLE_TEACHER, resource="exam_bank", action="create")
+    assert has_permission(top_role=ROLE_TEACHER, resource="exam", action="publish")
+    assert has_permission(top_role=ROLE_ADMIN, resource="exam_bank", action="delete")
+    assert not has_permission(top_role=ROLE_STUDENT, resource="exam_bank", action="create")
+    assert not has_permission(top_role=ROLE_STUDENT, resource="exam", action="publish")
+    assert not has_permission(
+        top_role=ROLE_TEACHER, resource="exam", action="publish", teacher_sub_role=TEACHER_SUB_SUBJECT_LEAD
+    )
+    assert not has_permission(
+        top_role=ROLE_TEACHER, resource="exam_bank", action="delete", teacher_sub_role=TEACHER_SUB_SUBJECT_LEAD
+    )

@@ -906,9 +906,9 @@
     "semantic_hash": ""
   },
   "app/api/exam.py": {
-    "mtime": 1797231831.9558165,
-    "seen": 1797232002.2612877,
-    "ast_hash": "e37c4dfa52f650803cc128744e3f2c4b",
+    "mtime": 1797254581.764539,
+    "seen": 1797254636.9175882,
+    "ast_hash": "f127c12a028d17e08dc0a39934e109af",
     "semantic_hash": ""
   },
   "app/api/notification.py": {
@@ -930,9 +930,9 @@
     "semantic_hash": ""
   },
   "app/api/question.py": {
-    "mtime": 1797239866.3008163,
-    "seen": 1797239920.2192013,
-    "ast_hash": "e21708fa7d0ea9aeb9bd12fc2feff6ac",
+    "mtime": 1797254524.2478375,
+    "seen": 1797254636.9175882,
+    "ast_hash": "aac59419fba243798753d1d640ce8056",
     "semantic_hash": ""
   },
   "app/core/__init__.py": {
@@ -960,9 +960,9 @@
     "semantic_hash": ""
   },
   "app/main.py": {
-    "mtime": 1797239867.6445937,
-    "seen": 1797239920.2192013,
-    "ast_hash": "4085c95bdfea60bfec6fbaf8951f3b17",
+    "mtime": 1797254525.7191532,
+    "seen": 1797254636.9175882,
+    "ast_hash": "ecc13a1312e75aa2bface8591722015f",
     "semantic_hash": ""
   },
   "app/models/__init__.py": {
@@ -1056,9 +1056,9 @@
     "semantic_hash": ""
   },
   "app/services/exam_service.py": {
-    "mtime": 1797231831.8253932,
-    "seen": 1797232002.2612877,
-    "ast_hash": "5de171e5cf6e8e04534c288b83f093fc",
+    "mtime": 1797254581.2447822,
+    "seen": 1797254636.9175882,
+    "ast_hash": "4acecff87f75374c94b6dc8158e5dbb0",
     "semantic_hash": ""
   },
   "app/services/grading_center.py": {
@@ -1080,9 +1080,9 @@
     "semantic_hash": ""
   },
   "app/services/question_service.py": {
-    "mtime": 1797231831.8503933,
-    "seen": 1797232002.2612877,
-    "ast_hash": "d98e5603cc6e66224fa2418878e03bfe",
+    "mtime": 1797254483.2434936,
+    "seen": 1797254636.9175882,
+    "ast_hash": "2717c2528851ae39de38c7ea42e1783f",
     "semantic_hash": ""
   },
   "app/services/review_service.py": {
@@ -1092,15 +1092,15 @@
     "semantic_hash": ""
   },
   "chem_audit/__init__.py": {
-    "mtime": 1797239811.810332,
-    "seen": 1797239920.2192013,
+    "mtime": 1797252693.9351177,
+    "seen": 1797253554.2488418,
     "ast_hash": "1c062c2ea5c595071a7c9c52a69043c7",
     "semantic_hash": ""
   },
   "chem_audit/equation_audit.py": {
-    "mtime": 1797239818.3978455,
-    "seen": 1797239920.2192013,
-    "ast_hash": "40a0d38e84f681b595e5e1e6b7d7c8ea",
+    "mtime": 1797252693.9361172,
+    "seen": 1797253554.2488418,
+    "ast_hash": "4f7136da4d176d0fe5e5064605afe67f",
     "semantic_hash": ""
   },
   "scripts/run_evals.py": {
@@ -1116,9 +1116,9 @@
     "semantic_hash": ""
   },
   "CONTEXT.md": {
-    "mtime": 1797239144.4571495,
-    "seen": 1797239160.1381242,
-    "ast_hash": "85b1fe97da7b4889b33429d3c9881936",
+    "mtime": 1797253841.5414636,
+    "seen": 1797253847.9700115,
+    "ast_hash": "489111e72a3d1f72420dbdcd8eb88126",
     "semantic_hash": ""
   },
   "DESIGN.md": {
@@ -1326,9 +1326,9 @@
     "semantic_hash": ""
   },
   "app/auth/permissions.py": {
-    "mtime": 1797238591.0430233,
-    "seen": 1797239160.1381242,
-    "ast_hash": "7946188c713067bd84d85e02ead20f41",
+    "mtime": 1797254471.8634222,
+    "seen": 1797254636.9175882,
+    "ast_hash": "0691f1d294d1452db31d180802ccc963",
     "semantic_hash": ""
   },
   "app/auth/security.py": {
@@ -1392,9 +1392,9 @@
     "semantic_hash": ""
   },
   "app/domain/teaching/models.py": {
-    "mtime": 1797238591.0460212,
-    "seen": 1797239160.1381242,
-    "ast_hash": "04f6ce840304af8a3266c0d9894930a3",
+    "mtime": 1797254463.957978,
+    "seen": 1797254636.9175882,
+    "ast_hash": "b27e6e17e8e8e7b4f5b7966f43f438e1",
     "semantic_hash": ""
   },
   "app/services/auth_service.py": {
@@ -1410,9 +1410,9 @@
     "semantic_hash": ""
   },
   "tests/test_alembic_migrations.py": {
-    "mtime": 1797238591.0836914,
-    "seen": 1797239160.1381242,
-    "ast_hash": "29707b69ab1f33b8a5269255b2a2b040",
+    "mtime": 1797254474.3776004,
+    "seen": 1797254636.9175882,
+    "ast_hash": "2c56c9f98a08fa6abee5d8f15bd78a41",
     "semantic_hash": ""
   },
   "tests/test_auth_api.py": {
@@ -1422,9 +1422,9 @@
     "semantic_hash": ""
   },
   "tests/test_auth_jwt_rbac.py": {
-    "mtime": 1797238591.0836914,
-    "seen": 1797239160.1381242,
-    "ast_hash": "8755ac155648709b6549c56cc29852c5",
+    "mtime": 1797254477.3628826,
+    "seen": 1797254636.9175882,
+    "ast_hash": "437c7f2bbe1d5116dd26175c5a087ce9",
     "semantic_hash": ""
   },
   "tests/test_config_db.py": {
@@ -1464,8 +1464,8 @@
     "semantic_hash": ""
   },
   "docs/adr/0014-equation-audit-engine.md": {
-    "mtime": 1797239211.5324547,
-    "seen": 1797239920.220209,
+    "mtime": 1797252693.9371176,
+    "seen": 1797253554.2498498,
     "ast_hash": "cb349abaa7f1aece562875dfa959b475",
     "semantic_hash": ""
   },
@@ -1554,273 +1554,495 @@
     "semantic_hash": ""
   },
   "app/services/equation_audit_service.py": {
-    "mtime": 1797239864.4338667,
-    "seen": 1797239920.2192013,
+    "mtime": 1797252693.9351177,
+    "seen": 1797253554.2488418,
     "ast_hash": "f33b6c89e1c88797f8d0d3f82e6e9dcd",
     "semantic_hash": ""
   },
   "tests/chem_audit/balance_cases_86.json": {
-    "mtime": 1797239851.408998,
-    "seen": 1797239920.2192013,
+    "mtime": 1797252694.001425,
+    "seen": 1797253554.2488418,
     "ast_hash": "a0b069b8aa3298dd1987deb14a8c8364",
     "semantic_hash": ""
   },
   "tests/chem_audit/test_audit_service.py": {
-    "mtime": 1797239869.174177,
-    "seen": 1797239920.2192013,
+    "mtime": 1797252694.001425,
+    "seen": 1797253554.2488418,
     "ast_hash": "653373118d47f688332edaf777f094ed",
     "semantic_hash": ""
   },
   "tests/chem_audit/test_balance_suite_86.py": {
-    "mtime": 1797239861.7561717,
-    "seen": 1797239920.2192013,
+    "mtime": 1797252694.001425,
+    "seen": 1797253554.2488418,
     "ast_hash": "9c9d8dd73a242e677a4cec4efa21e623",
     "semantic_hash": ""
   },
   "tests/chem_audit/test_dimensions.py": {
-    "mtime": 1797239859.6190636,
-    "seen": 1797239920.2192013,
+    "mtime": 1797252694.001425,
+    "seen": 1797253554.2488418,
     "ast_hash": "0f2906f8944c680c6a788927240ff229",
     "semantic_hash": ""
   },
   "tests/chem_audit/test_normalize_parse.py": {
-    "mtime": 1797239883.095801,
-    "seen": 1797239920.2192013,
+    "mtime": 1797252694.001425,
+    "seen": 1797253554.2488418,
     "ast_hash": "be8eb0ad0bd341f07bb62f0a51ec0473",
     "semantic_hash": ""
   },
   "tests/test_question_audit_api.py": {
-    "mtime": 1797239874.4855232,
-    "seen": 1797239920.2192013,
+    "mtime": 1797252694.001425,
+    "seen": 1797253554.2488418,
     "ast_hash": "a94b3b9f131cdb114be62f1ed459f17c",
     "semantic_hash": ""
   },
   "frontend/teacher/.oxlintrc.json": {
-    "mtime": 1797240526.619112,
-    "seen": 1797240765.895887,
-    "ast_hash": "029f4905006c1fffd96bc863e2d98d3e",
+    "mtime": 1797252693.9371176,
+    "seen": 1797253554.2488418,
+    "ast_hash": "1f0703525c59e961c2b7f20e78aa1cd4",
     "semantic_hash": ""
   },
   "frontend/teacher/package.json": {
-    "mtime": 1797240654.3108153,
-    "seen": 1797240765.895887,
-    "ast_hash": "9e9b449daf0014bbb5edc2cc43bf6150",
+    "mtime": 1797252693.9391167,
+    "seen": 1797253554.2488418,
+    "ast_hash": "c9bf66a2fdaeeec4e6619b0480c0aca9",
     "semantic_hash": ""
   },
   "frontend/teacher/src/App.tsx": {
-    "mtime": 1797240721.2620192,
-    "seen": 1797240765.895887,
-    "ast_hash": "963ce3f0c8f1751a66a45f807e7903d8",
+    "mtime": 1797252693.9411488,
+    "seen": 1797253554.2488418,
+    "ast_hash": "47677da743d7cdf6b4118fc4f8420b66",
     "semantic_hash": ""
   },
   "frontend/teacher/src/components/layout/TeacherLayout.tsx": {
-    "mtime": 1797240698.7547696,
-    "seen": 1797240765.895887,
+    "mtime": 1797252693.9441178,
+    "seen": 1797253554.2488418,
     "ast_hash": "f5443195812479496e097e6a983fa814",
     "semantic_hash": ""
   },
   "frontend/teacher/src/components/workbench/AuditBadges.tsx": {
-    "mtime": 1797240689.9033732,
-    "seen": 1797240765.895887,
+    "mtime": 1797252693.9447327,
+    "seen": 1797253554.2488418,
     "ast_hash": "339051069022aa2a07d12e46d86367a7",
     "semantic_hash": ""
   },
   "frontend/teacher/src/components/workbench/ChemMarkdown.tsx": {
-    "mtime": 1797240687.941939,
-    "seen": 1797240765.895887,
+    "mtime": 1797252693.945273,
+    "seen": 1797253554.2488418,
     "ast_hash": "5b672013c60ae0f5c18f4cc4bf62e1bc",
     "semantic_hash": ""
   },
   "frontend/teacher/src/components/workbench/EmptyState.tsx": {
-    "mtime": 1797240693.4012213,
-    "seen": 1797240765.895887,
+    "mtime": 1797252693.945786,
+    "seen": 1797253554.2488418,
     "ast_hash": "22749900396ba47c1505fb024e75b2ca",
     "semantic_hash": ""
   },
   "frontend/teacher/src/components/workbench/QuestionCard.tsx": {
-    "mtime": 1797240692.5892837,
-    "seen": 1797240765.895887,
+    "mtime": 1797252693.9458148,
+    "seen": 1797253554.2488418,
     "ast_hash": "a2e0184562d2c1e56b41ceee6916a984",
     "semantic_hash": ""
   },
   "frontend/teacher/src/data/fixtures.ts": {
-    "mtime": 1797240681.328207,
-    "seen": 1797240765.895887,
+    "mtime": 1797252693.9463568,
+    "seen": 1797253554.2488418,
     "ast_hash": "bc1f2c5cc4a73989dc1abff3c0e5e27e",
     "semantic_hash": ""
   },
   "frontend/teacher/src/main.tsx": {
-    "mtime": 1797240721.627065,
-    "seen": 1797240765.895887,
-    "ast_hash": "d4417bf74c0a0cc68daed1ae0aa36c79",
+    "mtime": 1797252693.9469013,
+    "seen": 1797253554.2488418,
+    "ast_hash": "e80e4c3caacc644aeb6da38f585650b4",
     "semantic_hash": ""
   },
   "frontend/teacher/src/pages/ExamWorkbenchPage.tsx": {
-    "mtime": 1797240719.2083101,
-    "seen": 1797240765.895887,
-    "ast_hash": "b69f194f4e312e9caa0232584f33abb7",
+    "mtime": 1797256012.6959586,
+    "seen": 1797256048.5955029,
+    "ast_hash": "e9cf9f49e4df70edbbaecd32404931aa",
     "semantic_hash": ""
   },
   "frontend/teacher/src/pages/HomePlaceholder.tsx": {
-    "mtime": 1797240720.3881738,
-    "seen": 1797240765.895887,
+    "mtime": 1797252693.9479852,
+    "seen": 1797253554.2488418,
     "ast_hash": "abc5238d86b6a6adf1dbcaedc0503738",
     "semantic_hash": ""
   },
   "frontend/teacher/src/services/auditApi.ts": {
-    "mtime": 1797240685.7105277,
-    "seen": 1797240765.895887,
+    "mtime": 1797252693.9479852,
+    "seen": 1797253554.2488418,
     "ast_hash": "3a78163aefc5035f67942d313c41c97d",
     "semantic_hash": ""
   },
   "frontend/teacher/src/theme/antdTheme.ts": {
-    "mtime": 1797240677.0328355,
-    "seen": 1797240765.895887,
+    "mtime": 1797252693.9488244,
+    "seen": 1797253554.2488418,
     "ast_hash": "253a6db295f6f1a16214c72b4e7d0e96",
     "semantic_hash": ""
   },
   "frontend/teacher/src/types/question.ts": {
-    "mtime": 1797240677.1823661,
-    "seen": 1797240765.895887,
+    "mtime": 1797252693.9493783,
+    "seen": 1797253554.2488418,
     "ast_hash": "6c72926b82d25925edc87d807462c043",
     "semantic_hash": ""
   },
   "frontend/teacher/src/vite-env.d.ts": {
-    "mtime": 1797240724.7416227,
-    "seen": 1797240765.895887,
+    "mtime": 1797252693.9499161,
+    "seen": 1797253554.2488418,
     "ast_hash": "822ef36e7f0635532d0770d3757619b4",
     "semantic_hash": ""
   },
   "frontend/teacher/tsconfig.app.json": {
-    "mtime": 1797240526.6505406,
-    "seen": 1797240765.895887,
-    "ast_hash": "5f2dafd737dea8a4ddcbb10f5113ac5a",
+    "mtime": 1797252693.950459,
+    "seen": 1797253554.2488418,
+    "ast_hash": "e4f83bdfdf660f5e5364945e14291d70",
     "semantic_hash": ""
   },
   "frontend/teacher/tsconfig.json": {
-    "mtime": 1797240526.6561725,
-    "seen": 1797240765.895887,
-    "ast_hash": "a3d39fa780ebff65444de257f291ce6c",
+    "mtime": 1797252693.950459,
+    "seen": 1797253554.2488418,
+    "ast_hash": "852c3a5df14a4b43ac28e9554ebedf4a",
     "semantic_hash": ""
   },
   "frontend/teacher/tsconfig.node.json": {
-    "mtime": 1797240526.6591787,
-    "seen": 1797240765.895887,
-    "ast_hash": "f9cb81ddcea69ffdab672fc8c48dca66",
+    "mtime": 1797252693.9510784,
+    "seen": 1797253554.2488418,
+    "ast_hash": "74cde0261ad0a13045ca0a05ab1542ae",
     "semantic_hash": ""
   },
   "frontend/teacher/vite.config.ts": {
-    "mtime": 1797240666.5139194,
-    "seen": 1797240765.895887,
-    "ast_hash": "de6f87dba913fdf9db6db7ade83f351b",
+    "mtime": 1797252693.9510784,
+    "seen": 1797253554.2488418,
+    "ast_hash": "36e31d4b8f7332d5932ac1a35fdd7c01",
     "semantic_hash": ""
   },
   "frontend/teacher/README.md": {
-    "mtime": 1797240526.6711872,
-    "seen": 1797240765.895887,
-    "ast_hash": "c0634625300325f8c7519a47b24f01c7",
+    "mtime": 1797252693.9381244,
+    "seen": 1797253554.2498498,
+    "ast_hash": "51d308fd403bd0ddd4699ca4f63d3c1b",
     "semantic_hash": ""
   },
   "frontend/teacher/index.html": {
-    "mtime": 1797240724.4670196,
-    "seen": 1797240765.895887,
-    "ast_hash": "7d713a884184c72451a5a43242bd0958",
+    "mtime": 1797252693.9381244,
+    "seen": 1797253554.2498498,
+    "ast_hash": "660858e86cc36c8ee5a7bfe01fefeb9d",
     "semantic_hash": ""
   },
   "openspec/changes/archive/2026-12-14-equation-audit-engine/.openspec.yaml": {
-    "mtime": 1797239238.3157816,
-    "seen": 1797240765.895887,
-    "ast_hash": "62e86cac70b812d78cc0edf08b88fd22",
+    "mtime": 1797252693.9969954,
+    "seen": 1797253554.2498498,
+    "ast_hash": "7e784521ff9649a3cdcf1020aaa9892e",
     "semantic_hash": ""
   },
   "openspec/changes/archive/2026-12-14-equation-audit-engine/design.md": {
-    "mtime": 1797239353.6630418,
-    "seen": 1797240765.895887,
+    "mtime": 1797252693.9979935,
+    "seen": 1797253554.2498498,
     "ast_hash": "25efe70c316318386f6c6705c4626392",
     "semantic_hash": ""
   },
   "openspec/changes/archive/2026-12-14-equation-audit-engine/proposal.md": {
-    "mtime": 1797239285.9536817,
-    "seen": 1797240765.895887,
+    "mtime": 1797252693.9979935,
+    "seen": 1797253554.2498498,
     "ast_hash": "c87a929995338882b36bf8207fb3531f",
     "semantic_hash": ""
   },
   "openspec/changes/archive/2026-12-14-equation-audit-engine/specs/equation-safety/spec.md": {
-    "mtime": 1797239325.6388037,
-    "seen": 1797240765.895887,
+    "mtime": 1797252693.9987338,
+    "seen": 1797253554.2498498,
     "ast_hash": "c7ef03ffe4debd8d8cfaa3accb2893a4",
     "semantic_hash": ""
   },
   "openspec/changes/archive/2026-12-14-equation-audit-engine/tasks.md": {
-    "mtime": 1797239893.3990045,
-    "seen": 1797240765.895887,
+    "mtime": 1797252693.9987338,
+    "seen": 1797253554.2498498,
     "ast_hash": "02f2ec0a45f21d8acb2ec90cf3c2b20d",
     "semantic_hash": ""
   },
-  "openspec/changes/question-workbench-ui/.openspec.yaml": {
-    "mtime": 1797240409.444377,
-    "seen": 1797240765.895887,
-    "ast_hash": "62e86cac70b812d78cc0edf08b88fd22",
-    "semantic_hash": ""
-  },
-  "openspec/changes/question-workbench-ui/design.md": {
-    "mtime": 1797240459.293167,
-    "seen": 1797240765.895887,
-    "ast_hash": "b3258de47dd27a4d6d6a85d71c5fba9e",
-    "semantic_hash": ""
-  },
-  "openspec/changes/question-workbench-ui/proposal.md": {
-    "mtime": 1797240426.6822064,
-    "seen": 1797240765.895887,
-    "ast_hash": "69c3bc54840e4715166c447b7cb74372",
-    "semantic_hash": ""
-  },
-  "openspec/changes/question-workbench-ui/specs/exam-workbench-ui/spec.md": {
-    "mtime": 1797240447.1492126,
-    "seen": 1797240765.895887,
-    "ast_hash": "e65cd090262a8780ccb3d67669990663",
-    "semantic_hash": ""
-  },
-  "openspec/changes/question-workbench-ui/tasks.md": {
-    "mtime": 1797240751.7044964,
-    "seen": 1797240765.895887,
-    "ast_hash": "cfb17b02c5c9a890e8435e5309e235dd",
-    "semantic_hash": ""
-  },
   "openspec/specs/equation-safety/spec.md": {
-    "mtime": 1797240294.289114,
-    "seen": 1797240765.895887,
+    "mtime": 1797252694.0004241,
+    "seen": 1797253554.2498498,
     "ast_hash": "a1a0408f0ffa09317fa92f95329337fa",
     "semantic_hash": ""
   },
   "frontend/teacher/public/favicon.svg": {
-    "mtime": 1797240526.705788,
-    "seen": 1797240765.895887,
+    "mtime": 1797252693.9401548,
+    "seen": 1797253554.2498498,
     "ast_hash": "7e840862161341271697daa99a40d76b",
     "semantic_hash": ""
   },
   "frontend/teacher/public/icons.svg": {
-    "mtime": 1797240526.720894,
-    "seen": 1797240765.895887,
-    "ast_hash": "3b4fcfcf393eca4d264dca4a4663bc37",
+    "mtime": 1797252693.9411488,
+    "seen": 1797253554.2498498,
+    "ast_hash": "21c7473c592c67dc87223d49892c8f0a",
     "semantic_hash": ""
   },
   "frontend/teacher/src/assets/hero.png": {
-    "mtime": 1797240526.6851864,
-    "seen": 1797240765.895887,
+    "mtime": 1797252693.9421184,
+    "seen": 1797253554.2498498,
     "ast_hash": "aead493361b27e7510691c5d7072dfc1",
     "semantic_hash": ""
   },
   "frontend/teacher/src/assets/react.svg": {
-    "mtime": 1797240526.7359087,
-    "seen": 1797240765.895887,
+    "mtime": 1797252693.9421184,
+    "seen": 1797253554.2498498,
     "ast_hash": "f0402b67b6ce880f65666bb49e841696",
     "semantic_hash": ""
   },
   "frontend/teacher/src/assets/vite.svg": {
-    "mtime": 1797240526.7475028,
-    "seen": 1797240765.895887,
-    "ast_hash": "9960a24288958394ac50e57ff638b036",
+    "mtime": 1797252693.9421184,
+    "seen": 1797253554.2498498,
+    "ast_hash": "6d5180a782d64c8cf51ba01c2a2184d8",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-14-question-workbench-ui/.openspec.yaml": {
+    "mtime": 1797252693.9987338,
+    "seen": 1797253554.2498498,
+    "ast_hash": "7e784521ff9649a3cdcf1020aaa9892e",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-14-question-workbench-ui/design.md": {
+    "mtime": 1797252693.9997783,
+    "seen": 1797253554.2498498,
+    "ast_hash": "b3258de47dd27a4d6d6a85d71c5fba9e",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-14-question-workbench-ui/proposal.md": {
+    "mtime": 1797252693.9997783,
+    "seen": 1797253554.2498498,
+    "ast_hash": "69c3bc54840e4715166c447b7cb74372",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-14-question-workbench-ui/specs/exam-workbench-ui/spec.md": {
+    "mtime": 1797252693.9997783,
+    "seen": 1797253554.2498498,
+    "ast_hash": "e65cd090262a8780ccb3d67669990663",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-14-question-workbench-ui/tasks.md": {
+    "mtime": 1797252694.0004241,
+    "seen": 1797253554.2498498,
+    "ast_hash": "cfb17b02c5c9a890e8435e5309e235dd",
+    "semantic_hash": ""
+  },
+  "openspec/specs/exam-workbench-ui/spec.md": {
+    "mtime": 1797252694.0004241,
+    "seen": 1797253554.2498498,
+    "ast_hash": "8dc88b4434d37449b6bc99b5b0a6fba6",
+    "semantic_hash": ""
+  },
+  "docs/adr/0015-question-single-exam-ownership.md": {
+    "mtime": 1797253969.944311,
+    "seen": 1797254113.1683137,
+    "ast_hash": "b50d097f8c2d077bc98234d02a9d5db6",
+    "semantic_hash": ""
+  },
+  "docs/adr/0016-exam-publish-gate.md": {
+    "mtime": 1797253973.6346993,
+    "seen": 1797254113.1683137,
+    "ast_hash": "fff0c0d63e805e310457c85b22be5f3f",
+    "semantic_hash": ""
+  },
+  "openspec/changes/exam-bank-lifecycle/.openspec.yaml": {
+    "mtime": 1797253985.1053545,
+    "seen": 1797254113.1683137,
+    "ast_hash": "62e86cac70b812d78cc0edf08b88fd22",
+    "semantic_hash": ""
+  },
+  "openspec/changes/exam-bank-lifecycle/design.md": {
+    "mtime": 1797254086.9576018,
+    "seen": 1797254113.1683137,
+    "ast_hash": "6abde92ce6a00bedbf7f851f9370f22e",
+    "semantic_hash": ""
+  },
+  "openspec/changes/exam-bank-lifecycle/proposal.md": {
+    "mtime": 1797254018.881163,
+    "seen": 1797254113.1683137,
+    "ast_hash": "8e678ed1b7708d4a377dc8d9b26cbe37",
+    "semantic_hash": ""
+  },
+  "openspec/changes/exam-bank-lifecycle/specs/auth-rbac/spec.md": {
+    "mtime": 1797254062.1147091,
+    "seen": 1797254113.1683137,
+    "ast_hash": "b32122aef046def6d83139cf1649c448",
+    "semantic_hash": ""
+  },
+  "openspec/changes/exam-bank-lifecycle/specs/exam-bank/spec.md": {
+    "mtime": 1797254038.7349849,
+    "seen": 1797254113.1683137,
+    "ast_hash": "3490310e4da0ecf9b3c4cab87693485d",
+    "semantic_hash": ""
+  },
+  "openspec/changes/exam-bank-lifecycle/specs/exam-lifecycle/spec.md": {
+    "mtime": 1797254052.912068,
+    "seen": 1797254113.1683137,
+    "ast_hash": "9cdef7b66c53ee95303ff5f3b770b917",
+    "semantic_hash": ""
+  },
+  "openspec/changes/exam-bank-lifecycle/specs/teaching-data-model/spec.md": {
+    "mtime": 1797254059.1145885,
+    "seen": 1797254113.1683137,
+    "ast_hash": "24d8264b1bc332eeae9c6fca5a933d94",
+    "semantic_hash": ""
+  },
+  "openspec/changes/exam-bank-lifecycle/tasks.md": {
+    "mtime": 1797254615.1158626,
+    "seen": 1797254636.9185874,
+    "ast_hash": "10e44a2a865948c0086f3e42e615ce25",
+    "semantic_hash": ""
+  },
+  "alembic/versions/0003_exam_bank_lifecycle.py": {
+    "mtime": 1797254469.0523849,
+    "seen": 1797254636.9175882,
+    "ast_hash": "3ee0cd8b5dc91a867de53d389f25b34d",
+    "semantic_hash": ""
+  },
+  "app/api/exam_bank.py": {
+    "mtime": 1797255957.1909893,
+    "seen": 1797256048.5955029,
+    "ast_hash": "9654825683590784ab4da6e853d62d95",
+    "semantic_hash": ""
+  },
+  "app/services/exam_bank_service.py": {
+    "mtime": 1797255955.5781424,
+    "seen": 1797256048.5955029,
+    "ast_hash": "c5aafbc4eeee3486d4aef6590422e84f",
+    "semantic_hash": ""
+  },
+  "tests/test_exam_bank_lifecycle.py": {
+    "mtime": 1797256033.8040743,
+    "seen": 1797256048.5955029,
+    "ast_hash": "40962c2d2bbdcf9dfabb2892fe8ec931",
+    "semantic_hash": ""
+  },
+  "openspec/changes/exam-paper-export/.openspec.yaml": {
+    "mtime": 1797254264.22781,
+    "seen": 1797254636.9185874,
+    "ast_hash": "62e86cac70b812d78cc0edf08b88fd22",
+    "semantic_hash": ""
+  },
+  "openspec/changes/exam-paper-export/design.md": {
+    "mtime": 1797254342.9482226,
+    "seen": 1797254636.9185874,
+    "ast_hash": "c65f671bb9d660de1d95731be054ee78",
+    "semantic_hash": ""
+  },
+  "openspec/changes/exam-paper-export/proposal.md": {
+    "mtime": 1797254319.8683167,
+    "seen": 1797254636.9185874,
+    "ast_hash": "1e93d1706935bb20206cde6c4b40af20",
+    "semantic_hash": ""
+  },
+  "openspec/changes/exam-paper-export/specs/exam-paper-export/spec.md": {
+    "mtime": 1797254330.1553643,
+    "seen": 1797254636.9185874,
+    "ast_hash": "3fba72940adbc84dd5189a0aa7cb90b5",
+    "semantic_hash": ""
+  },
+  "openspec/changes/exam-paper-export/tasks.md": {
+    "mtime": 1797254347.496467,
+    "seen": 1797254636.9185874,
+    "ast_hash": "64fef966e234d6d39f8a7aca5bcf8c07",
+    "semantic_hash": ""
+  },
+  "openspec/changes/question-vector-retrieval/.openspec.yaml": {
+    "mtime": 1797254262.9632192,
+    "seen": 1797254636.9185874,
+    "ast_hash": "62e86cac70b812d78cc0edf08b88fd22",
+    "semantic_hash": ""
+  },
+  "openspec/changes/question-vector-retrieval/design.md": {
+    "mtime": 1797254303.3484497,
+    "seen": 1797254636.9185874,
+    "ast_hash": "6d4c03278a9dac82da403af399a37ffd",
+    "semantic_hash": ""
+  },
+  "openspec/changes/question-vector-retrieval/proposal.md": {
+    "mtime": 1797254275.2425308,
+    "seen": 1797254636.9185874,
+    "ast_hash": "772bf463ffaaab5405b003e2c54b4bd4",
+    "semantic_hash": ""
+  },
+  "openspec/changes/question-vector-retrieval/specs/question-vector-retrieval/spec.md": {
+    "mtime": 1797254289.3065898,
+    "seen": 1797254636.9185874,
+    "ast_hash": "ac3353039f48fa97ffcd66748fe0dce5",
+    "semantic_hash": ""
+  },
+  "openspec/changes/question-vector-retrieval/tasks.md": {
+    "mtime": 1797254310.0322113,
+    "seen": 1797254636.9185874,
+    "ast_hash": "e7c26904d81f87722fea6a5a4d6e6d3c",
+    "semantic_hash": ""
+  },
+  "frontend/teacher/src/components/workbench/BankTab.tsx": {
+    "mtime": 1797255990.5717697,
+    "seen": 1797256048.5955029,
+    "ast_hash": "3776ddce5f346c18a74736aaf6f182bd",
+    "semantic_hash": ""
+  },
+  "frontend/teacher/src/components/workbench/ExamsTab.tsx": {
+    "mtime": 1797256012.9564137,
+    "seen": 1797256048.5955029,
+    "ast_hash": "d370da76b1a45f6e91be996e4f3e4e01",
+    "semantic_hash": ""
+  },
+  "frontend/teacher/src/services/apiErrors.ts": {
+    "mtime": 1797255963.7558393,
+    "seen": 1797256048.5955029,
+    "ast_hash": "d641b3879a73ca2cd78e275c1e147171",
+    "semantic_hash": ""
+  },
+  "frontend/teacher/src/services/examApi.ts": {
+    "mtime": 1797255969.5272324,
+    "seen": 1797256048.5955029,
+    "ast_hash": "3168b023dcb12a7a6308207affc4006b",
+    "semantic_hash": ""
+  },
+  "frontend/teacher/src/services/examBankApi.ts": {
+    "mtime": 1797255966.8405442,
+    "seen": 1797256048.5955029,
+    "ast_hash": "d2431ec97657f32c81fd74ef741a0619",
+    "semantic_hash": ""
+  },
+  "frontend/teacher/src/services/http.ts": {
+    "mtime": 1797255960.7969139,
+    "seen": 1797256048.5955029,
+    "ast_hash": "cc18aced164a84bdd7d9f2fb84abd099",
+    "semantic_hash": ""
+  },
+  "frontend/teacher/src/services/questionApi.ts": {
+    "mtime": 1797255972.6406555,
+    "seen": 1797256048.5955029,
+    "ast_hash": "8e5e500e6b50590e56accd413d0d5a63",
+    "semantic_hash": ""
+  },
+  "openspec/changes/exam-bank-exam-ui/.openspec.yaml": {
+    "mtime": 1797255708.439871,
+    "seen": 1797256048.5955029,
+    "ast_hash": "62e86cac70b812d78cc0edf08b88fd22",
+    "semantic_hash": ""
+  },
+  "openspec/changes/exam-bank-exam-ui/design.md": {
+    "mtime": 1797255775.9344242,
+    "seen": 1797256048.5955029,
+    "ast_hash": "270547da144d64bc59b0eaf8f53de576",
+    "semantic_hash": ""
+  },
+  "openspec/changes/exam-bank-exam-ui/proposal.md": {
+    "mtime": 1797255727.7697024,
+    "seen": 1797256048.5955029,
+    "ast_hash": "1e03bdd2fcee0732bd616b319ee7a071",
+    "semantic_hash": ""
+  },
+  "openspec/changes/exam-bank-exam-ui/specs/exam-workbench-ui/spec.md": {
+    "mtime": 1797255756.3466167,
+    "seen": 1797256048.5955029,
+    "ast_hash": "491fec697d5a8dced9051e1716d6e364",
+    "semantic_hash": ""
+  },
+  "openspec/changes/exam-bank-exam-ui/tasks.md": {
+    "mtime": 1797256036.433761,
+    "seen": 1797256048.5955029,
+    "ast_hash": "41f8d113ecaebb9638f2e1a96782fead",
     "semantic_hash": ""
   }
 }

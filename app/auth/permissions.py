@@ -47,10 +47,20 @@ ROLE_PERMISSIONS: dict[str, dict[str, set[str]]] = {
     "exam": {
         "create": {ROLE_ADMIN, ROLE_TEACHER},
         "read": {ROLE_ADMIN, ROLE_TEACHER},
+        "update": {ROLE_ADMIN, ROLE_TEACHER},
+        "delete": {ROLE_ADMIN, ROLE_TEACHER},
+        "publish": {ROLE_ADMIN, ROLE_TEACHER},
+    },
+    "exam_bank": {
+        "create": {ROLE_ADMIN, ROLE_TEACHER},
+        "read": {ROLE_ADMIN, ROLE_TEACHER},
+        "update": {ROLE_ADMIN, ROLE_TEACHER},
+        "delete": {ROLE_ADMIN, ROLE_TEACHER},
     },
     "question": {
         "create": {ROLE_ADMIN, ROLE_TEACHER},
         "read": {ROLE_ADMIN, ROLE_TEACHER},
+        "update": {ROLE_ADMIN, ROLE_TEACHER},
     },
     "ocr": {
         "create": {ROLE_ADMIN, ROLE_TEACHER},
@@ -107,8 +117,9 @@ def has_permission(
 
     if top_role == ROLE_TEACHER and teacher_sub_role == TEACHER_SUB_SUBJECT_LEAD:
         # subject lead: read-only for write actions on teaching resources
-        if action in {"create", "update", "delete", "write", "send", "bind"} and resource in {
+        if action in {"create", "update", "delete", "write", "send", "bind", "publish"} and resource in {
             "exam",
+            "exam_bank",
             "question",
             "ocr",
             "student",

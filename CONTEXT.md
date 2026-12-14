@@ -29,10 +29,18 @@ Unified login identity: username/password (credentials only here) linked 1:1 to 
 _Avoid_: storing passwords on Teacher/Student/Parent; conflating Account.role with Persona
 
 **ExamRecord / 考试记录**:
-A class-scoped exam, practice, or homework session with lifecycle state and aggregate stats.
+A class-scoped exam, practice, or homework session with lifecycle state and aggregate stats. Owned by the creating Teacher; only that teacher (and admin) may update, publish, or delete it. After `Published`, the question list is frozen for this product slice (no add/remove, no unpublish).
 
 **Question / 题目**:
-A chemistry item with stem, options/answer, knowledge tags, difficulty, source, and audit status.
+A chemistry item with stem, options/answer, knowledge tags, difficulty, source, and audit status. At most one ExamRecord owns a Question at a time (single exam association).
+_Avoid_: assuming one Question can sit on multiple exams without copy or a future join model
+
+**QuestionSet / 真题集**:
+Teacher-owned named collection of historical or custom items with region/year metadata; Doc24「题库文件夹」and `/exam-sets` refer to this same entity. System presets are non-deletable; deleting a set removes membership only, not Question rows.
+_Avoid_: treating「题库文件夹」as a separate entity; conflating QuestionSet with HistoricalExam
+
+**HistoricalExam / 历年真题**:
+Preloaded gaokao/mock items used as RAG grounding for generation and search.
 
 **StudentAnswer / 学生作答**:
 One student's response to a question in an exam/practice, including correctness and barrier label.
@@ -78,7 +86,15 @@ Teacher-authored correction of a student's barrier profile or answer judgment th
 `easy` | `medium` | `hard` | `competition` (competition is manual-entry only for generation).
 
 **Exam State / 考试状态**:
-Lifecycle: `Draft` → `AddingQuestions` → `Published` → `InProgress` → `Completed` (plus delete from Draft).
+Lifecycle: `Draft` → `AddingQuestions` → `Published` → `InProgress` → `Completed` (plus delete from Draft). While Draft, teachers may add/remove questions without requiring a transition into `AddingQuestions`.
+_Avoid_: treating `AddingQuestions` as mandatory for every exam that has items
+
+**Publish Gate / 发布门槛**:
+An ExamRecord may move to `Published` only when it has ≥1 Question and every item has an explicit releasable audit disposition (unaudited or blocked items fail the gate). Dimension-level `warning` alone does not fail the gate.
+_Avoid_: publishing with missing audit; treating dimension `warning` as a publish block
+
+**Exam-Bank Visibility / 题库可见性**:
+Non-preset QuestionSets are readable/writable only by the owning Teacher (and admin). System presets are readable by teachers in the school and not deletable.
 
 **Exam Workbench / 出题工作台**:
 Teacher four-tab surface for AI generation, manual entry, OCR import, and bank operations.
@@ -91,14 +107,8 @@ Deterministic review of chemical equations across four dimensions: coefficient b
 _Avoid_: treating dimension-level `warning` as overall status; using LLM alone for hazard/balance judgment
 
 **Audit Overall / 审核综合结果**:
-Equation-level disposition after four-dimension review: `passed` (may surface to users; warnings remain in the report) or `blocked` (must not auto-release as a correct/final equation). Hard block is driven by failed balance (and other configured hard fails); condition/product warnings alone do not block.
-_Avoid_: conflating with Question.audit_status until a write-path change maps them explicitly
-
-**QuestionSet / 真题集**:
-Named collection of historical or custom exam items with region/year metadata.
-
-**HistoricalExam / 历年真题**:
-Preloaded gaokao/mock items used as RAG grounding for generation and search.
+Equation-level disposition after four-dimension review: `passed` (may surface to users; warnings remain in the report) or `blocked` (must not auto-release as a correct/final equation). Hard block is driven by failed balance (and other configured hard fails); condition/product warnings alone do not block. Persist Overall onto the Question so Publish Gate can read it.
+_Avoid_: treating dimension `warning` as overall `blocked`; leaving published exams with unaudited items
 
 ## Agent concepts · Agent 概念
 
