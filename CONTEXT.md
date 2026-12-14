@@ -15,16 +15,18 @@ A school year band under a school (e.g. 高一 / 高二 / 高三).
 A teaching group under a grade that contains students and exam records.
 
 **Teacher / 教师**:
-A school staff member with approval status and RBAC role (admin / academic / subject lead / teacher).
+A school staff member with approval status. Top-level Account.role is `teacher` (or `admin`); Teacher.role holds the sub-role overlay (`admin` / `教务管理员` / `学科组长` / `teacher`).
+_Avoid_: treating Teacher.role as a fifth top-level login role
 
 **Student / 学生**:
 Learner in a class; holds barrier profile, practice tracking, and parent binding code.
 
 **Parent / 家长**:
-Guardian bound to one or more students via binding codes; receives reports and alerts only for bound children.
+Guardian bound to one or more students via binding codes; receives reports and alerts only for bound children. Login credentials live on Account only — Parent has no password fields.
 
 **Account / 账户**:
-Unified login identity linking username/password to exactly one role entity (teacher, student, or parent).
+Unified login identity: username/password (credentials only here) linked 1:1 to exactly one of Teacher | Student | Parent. Top-level roles: `admin` | `teacher` | `student` | `parent`. Distinct from Agent **Persona** (prompt/tool visibility).
+_Avoid_: storing passwords on Teacher/Student/Parent; conflating Account.role with Persona
 
 **ExamRecord / 考试记录**:
 A class-scoped exam, practice, or homework session with lifecycle state and aggregate stats.

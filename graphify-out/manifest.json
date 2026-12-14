@@ -876,9 +876,9 @@
     "semantic_hash": ""
   },
   "app/api/__init__.py": {
-    "mtime": 1797231831.624285,
-    "seen": 1797232002.2612877,
-    "ast_hash": "81051bcc2cf1bedf378224b0a93e2877",
+    "mtime": 1797237270.6594448,
+    "seen": 1797237609.5145383,
+    "ast_hash": "332d89ef26fe7072ea3e5e6074086042",
     "semantic_hash": ""
   },
   "app/api/agent.py": {
@@ -894,9 +894,9 @@
     "semantic_hash": ""
   },
   "app/api/auth.py": {
-    "mtime": 1797231831.7763946,
-    "seen": 1797232002.2612877,
-    "ast_hash": "7f42244456f999781a8f7dbe4ff26cff",
+    "mtime": 1797237239.0127416,
+    "seen": 1797237609.5145383,
+    "ast_hash": "b0f3bc0e9f01f87bc3b1c83f2c2f68c4",
     "semantic_hash": ""
   },
   "app/api/diagnosis.py": {
@@ -918,9 +918,9 @@
     "semantic_hash": ""
   },
   "app/api/ocr.py": {
-    "mtime": 1797231831.9059763,
-    "seen": 1797232002.2612877,
-    "ast_hash": "f3b0d3b9bd4162efe4af9b71aacf916f",
+    "mtime": 1797237256.6060042,
+    "seen": 1797237609.5145383,
+    "ast_hash": "30da6acf497e17c4ae3d80f8f2584df3",
     "semantic_hash": ""
   },
   "app/api/practice.py": {
@@ -942,15 +942,15 @@
     "semantic_hash": ""
   },
   "app/core/config.py": {
-    "mtime": 1797231831.6982238,
-    "seen": 1797232002.2612877,
-    "ast_hash": "7ccad5221fc3259510210c1a7c2d4eb0",
+    "mtime": 1797237143.1965642,
+    "seen": 1797237609.5145383,
+    "ast_hash": "86179699ff9d8a0a7924ac25a7d3c85b",
     "semantic_hash": ""
   },
   "app/core/db.py": {
-    "mtime": 1797231831.7293947,
-    "seen": 1797232002.2612877,
-    "ast_hash": "93af18fc3e79aa3b7d12fd46dd2a171c",
+    "mtime": 1797237145.445972,
+    "seen": 1797237609.5145383,
+    "ast_hash": "ff73da1b7f6b6dc7e3a2318cc3f22d2f",
     "semantic_hash": ""
   },
   "app/core/security.py": {
@@ -960,9 +960,9 @@
     "semantic_hash": ""
   },
   "app/main.py": {
-    "mtime": 1797232038.160115,
-    "seen": 1797232066.4121413,
-    "ast_hash": "a48d2d4a290bdd7e62abfbabe7fc2204",
+    "mtime": 1797237258.4194922,
+    "seen": 1797237609.5145383,
+    "ast_hash": "3b918ba6fd47bb5052a8f4de5689374e",
     "semantic_hash": ""
   },
   "app/models/__init__.py": {
@@ -1116,9 +1116,9 @@
     "semantic_hash": ""
   },
   "CONTEXT.md": {
-    "mtime": 1797231974.607574,
-    "seen": 1797232002.2622876,
-    "ast_hash": "212a8060137152e29a1e4f2997665884",
+    "mtime": 1797237523.545158,
+    "seen": 1797237609.5150468,
+    "ast_hash": "9978524dd7aadb53e06d66d048214b8c",
     "semantic_hash": ""
   },
   "DESIGN.md": {
@@ -1275,6 +1275,246 @@
     "mtime": 1788780128.0,
     "seen": 1797232002.2622876,
     "ast_hash": "5e923af7b9cf7c316bb107827a359b1f",
+    "semantic_hash": ""
+  },
+  "alembic/env.py": {
+    "mtime": 1797237263.5243676,
+    "seen": 1797237609.5145383,
+    "ast_hash": "10eae068f5410bfeaaf63ed1846b8b4d",
+    "semantic_hash": ""
+  },
+  "alembic/versions/0001_identity_org.py": {
+    "mtime": 1797237338.463089,
+    "seen": 1797237609.5145383,
+    "ast_hash": "61df770b31f6e4b17f0ed47518982c45",
+    "semantic_hash": ""
+  },
+  "alembic/versions/0002_teaching_ocr.py": {
+    "mtime": 1797237370.7197242,
+    "seen": 1797237609.5145383,
+    "ast_hash": "259eef3d8b5d2ded2c08298c58966240",
+    "semantic_hash": ""
+  },
+  "app/api/parent.py": {
+    "mtime": 1797237243.420537,
+    "seen": 1797237609.5145383,
+    "ast_hash": "66a0afad0f8fce40b9fe3c8997eace18",
+    "semantic_hash": ""
+  },
+  "app/api/teacher_applications.py": {
+    "mtime": 1797237255.9478464,
+    "seen": 1797237609.5145383,
+    "ast_hash": "f0d267c845ce3dd13f7fa4126d25285d",
+    "semantic_hash": ""
+  },
+  "app/auth/__init__.py": {
+    "mtime": 1797237147.8681712,
+    "seen": 1797237609.5145383,
+    "ast_hash": "6694ecab5ee6f7c5ea5c111e627665e6",
+    "semantic_hash": ""
+  },
+  "app/auth/deps.py": {
+    "mtime": 1797237210.029519,
+    "seen": 1797237609.5145383,
+    "ast_hash": "cc01a76ba915e34fa9ac979c7f79ff4a",
+    "semantic_hash": ""
+  },
+  "app/auth/middleware.py": {
+    "mtime": 1797237445.4648001,
+    "seen": 1797237609.5145383,
+    "ast_hash": "7075331d6fb2f628496b2399fc31ad2b",
+    "semantic_hash": ""
+  },
+  "app/auth/permissions.py": {
+    "mtime": 1797237560.294458,
+    "seen": 1797237609.5145383,
+    "ast_hash": "7946188c713067bd84d85e02ead20f41",
+    "semantic_hash": ""
+  },
+  "app/auth/security.py": {
+    "mtime": 1797237580.0111687,
+    "seen": 1797237609.5145383,
+    "ast_hash": "f4e404701e82cc83cee7cde8ce293ce3",
+    "semantic_hash": ""
+  },
+  "app/domain/__init__.py": {
+    "mtime": 1797237145.637101,
+    "seen": 1797237609.5145383,
+    "ast_hash": "155529c519956e71c94b6dffa6614c2e",
+    "semantic_hash": ""
+  },
+  "app/domain/identity/__init__.py": {
+    "mtime": 1797237146.6058726,
+    "seen": 1797237609.5145383,
+    "ast_hash": "529dcb3167f83457a444eddda537b984",
+    "semantic_hash": ""
+  },
+  "app/domain/identity/models.py": {
+    "mtime": 1797237178.1827216,
+    "seen": 1797237609.5145383,
+    "ast_hash": "c0372f8d4877095cec10ae220bd9bec2",
+    "semantic_hash": ""
+  },
+  "app/domain/ocr/__init__.py": {
+    "mtime": 1797237147.6041694,
+    "seen": 1797237609.5145383,
+    "ast_hash": "55e3fdc56d315c300ffa12268774733a",
+    "semantic_hash": ""
+  },
+  "app/domain/ocr/models.py": {
+    "mtime": 1797237190.304801,
+    "seen": 1797237609.5145383,
+    "ast_hash": "e372064aa96271ebd7a90e03502bbcbc",
+    "semantic_hash": ""
+  },
+  "app/domain/org/__init__.py": {
+    "mtime": 1797237146.1828055,
+    "seen": 1797237609.5145383,
+    "ast_hash": "7c0927172a7fad886dd67834e5d6eb53",
+    "semantic_hash": ""
+  },
+  "app/domain/org/models.py": {
+    "mtime": 1797237170.1188989,
+    "seen": 1797237609.5145383,
+    "ast_hash": "f128840dee732e27812cedf11cf721d5",
+    "semantic_hash": ""
+  },
+  "app/domain/registry.py": {
+    "mtime": 1797237190.979563,
+    "seen": 1797237609.5145383,
+    "ast_hash": "0a185154d4185ebad55887146770317b",
+    "semantic_hash": ""
+  },
+  "app/domain/teaching/__init__.py": {
+    "mtime": 1797237147.2587652,
+    "seen": 1797237609.5145383,
+    "ast_hash": "eac9324cdbedb7bc305a37d2a3c7ae8a",
+    "semantic_hash": ""
+  },
+  "app/domain/teaching/models.py": {
+    "mtime": 1797237186.6751645,
+    "seen": 1797237609.5145383,
+    "ast_hash": "04f6ce840304af8a3266c0d9894930a3",
+    "semantic_hash": ""
+  },
+  "app/services/auth_service.py": {
+    "mtime": 1797237235.3857338,
+    "seen": 1797237609.5145383,
+    "ast_hash": "ca0da89ec53b58d100307b49e49f0e66",
+    "semantic_hash": ""
+  },
+  "tests/conftest.py": {
+    "mtime": 1797237273.5739186,
+    "seen": 1797237609.5145383,
+    "ast_hash": "0b02e5dbc07c56ae6e7d15dc636bfc24",
+    "semantic_hash": ""
+  },
+  "tests/test_alembic_migrations.py": {
+    "mtime": 1797237508.0540326,
+    "seen": 1797237609.5145383,
+    "ast_hash": "29707b69ab1f33b8a5269255b2a2b040",
+    "semantic_hash": ""
+  },
+  "tests/test_auth_api.py": {
+    "mtime": 1797237502.2812514,
+    "seen": 1797237609.5145383,
+    "ast_hash": "148f030be825d38d01ef964a36b8c52b",
+    "semantic_hash": ""
+  },
+  "tests/test_auth_jwt_rbac.py": {
+    "mtime": 1797237483.6623147,
+    "seen": 1797237609.5145383,
+    "ast_hash": "8755ac155648709b6549c56cc29852c5",
+    "semantic_hash": ""
+  },
+  "tests/test_config_db.py": {
+    "mtime": 1797237450.2944791,
+    "seen": 1797237609.5145383,
+    "ast_hash": "6f2ef1a41fe1990dcd3aa22e42a05236",
+    "semantic_hash": ""
+  },
+  "tests/test_domain_imports.py": {
+    "mtime": 1797237452.9426606,
+    "seen": 1797237609.5145383,
+    "ast_hash": "7c79110eeaa7478286a47178db86513d",
+    "semantic_hash": ""
+  },
+  "tests/test_org_identity_models.py": {
+    "mtime": 1797237465.090996,
+    "seen": 1797237609.5145383,
+    "ast_hash": "72e61f7637a8b1da4e091e839e122009",
+    "semantic_hash": ""
+  },
+  "tests/test_teaching_ocr_models.py": {
+    "mtime": 1797237476.140253,
+    "seen": 1797237609.5145383,
+    "ast_hash": "c2873db84eaf15237a4f39241be29563",
+    "semantic_hash": ""
+  },
+  "docs/adr/0013-auth-domain-layout.md": {
+    "mtime": 1797237599.7027347,
+    "seen": 1797237609.5150468,
+    "ast_hash": "a1680ba5acf3ff7e960e60af625cdb0a",
+    "semantic_hash": ""
+  },
+  "openspec/changes/data-model-and-auth/.openspec.yaml": {
+    "mtime": 1797236237.9986186,
+    "seen": 1797237609.5150666,
+    "ast_hash": "62e86cac70b812d78cc0edf08b88fd22",
+    "semantic_hash": ""
+  },
+  "openspec/changes/data-model-and-auth/design.md": {
+    "mtime": 1797237040.1292083,
+    "seen": 1797237609.5150666,
+    "ast_hash": "6e472b95549096bb97a3788f40b26cac",
+    "semantic_hash": ""
+  },
+  "openspec/changes/data-model-and-auth/proposal.md": {
+    "mtime": 1797236926.2301455,
+    "seen": 1797237609.5150666,
+    "ast_hash": "09793b5071bae4081bb81bd805951305",
+    "semantic_hash": ""
+  },
+  "openspec/changes/data-model-and-auth/specs/account-identity/spec.md": {
+    "mtime": 1797236288.1912084,
+    "seen": 1797237609.5150666,
+    "ast_hash": "20008e2d14788f723c7168a6a03eb967",
+    "semantic_hash": ""
+  },
+  "openspec/changes/data-model-and-auth/specs/auth-rbac/spec.md": {
+    "mtime": 1797237006.9029822,
+    "seen": 1797237609.5150666,
+    "ast_hash": "8f33ec0a811e145f7d49dd2bb9e9664d",
+    "semantic_hash": ""
+  },
+  "openspec/changes/data-model-and-auth/specs/ocr-data-model/spec.md": {
+    "mtime": 1797237037.4410117,
+    "seen": 1797237609.5150666,
+    "ast_hash": "7319dd3c9df2df6f9c3e2aa613e31d2d",
+    "semantic_hash": ""
+  },
+  "openspec/changes/data-model-and-auth/specs/school-organization/spec.md": {
+    "mtime": 1797236294.8240738,
+    "seen": 1797237609.5150666,
+    "ast_hash": "3fb9d0c92d804d5822e8ba85c492e2eb",
+    "semantic_hash": ""
+  },
+  "openspec/changes/data-model-and-auth/specs/teaching-data-model/spec.md": {
+    "mtime": 1797237031.8614168,
+    "seen": 1797237609.5150666,
+    "ast_hash": "ccd3a48531333b6912deba2c746ea702",
+    "semantic_hash": ""
+  },
+  "openspec/changes/data-model-and-auth/tasks.md": {
+    "mtime": 1797237598.1616952,
+    "seen": 1797237609.5150666,
+    "ast_hash": "7d9650bd3cf859aaa49af819b56207a7",
+    "semantic_hash": ""
+  },
+  "requirements.txt": {
+    "mtime": 1797237580.7673893,
+    "seen": 1797237609.5150666,
+    "ast_hash": "b544960369fdc1f555399c24f4c7aab3",
     "semantic_hash": ""
   }
 }

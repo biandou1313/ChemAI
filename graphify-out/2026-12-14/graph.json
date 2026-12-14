@@ -9180,6 +9180,17 @@
       "source_location": "L1"
     },
     {
+      "id": "agent_init_rationale_1",
+      "label": "ChemAI Agent package (LangGraph ReAct, personas, guard, gateway).",
+      "_origin": "ast",
+      "community": 198,
+      "community_name": "agent/__init__.py",
+      "file_type": "rationale",
+      "norm_label": "chemai agent package (langgraph react, personas, guard, gateway).",
+      "source_file": "agent/__init__.py",
+      "source_location": "L1"
+    },
+    {
       "id": "agent_personas_init",
       "label": "personas/__init__.py",
       "_origin": "ast",
@@ -9799,6 +9810,17 @@
       "source_location": "L1"
     },
     {
+      "id": "app_init_rationale_1",
+      "label": "ChemAI backend application package.",
+      "_origin": "ast",
+      "community": 219,
+      "community_name": "app/__init__.py",
+      "file_type": "rationale",
+      "norm_label": "chemai backend application package.",
+      "source_file": "app/__init__.py",
+      "source_location": "L1"
+    },
+    {
       "id": "agents_skills_tdd_skill",
       "label": "tdd/SKILL.md",
       "_origin": "ast",
@@ -9966,6 +9988,17 @@
       "community_name": "main.py",
       "file_type": "code",
       "norm_label": "main.py",
+      "source_file": "app/main.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_main_rationale_1",
+      "label": "ChemAI FastAPI entrypoint (skeleton).",
+      "_origin": "ast",
+      "community": 220,
+      "community_name": "main.py",
+      "file_type": "rationale",
+      "norm_label": "chemai fastapi entrypoint (skeleton).",
       "source_file": "app/main.py",
       "source_location": "L1"
     },
@@ -39625,6 +39658,39 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".agents/skills/setup-ts-deep-modules/dependency-cruiser.config.cjs"
+    },
+    {
+      "source": "agent_init_rationale_1",
+      "target": "agent_init",
+      "relation": "rationale_for",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "agent/__init__.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_init_rationale_1",
+      "target": "app_init",
+      "relation": "rationale_for",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/__init__.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_main_rationale_1",
+      "target": "app_main",
+      "relation": "rationale_for",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/main.py",
+      "source_location": "L1",
+      "weight": 1.0
     },
     {
       "source": "agents_skills_ask_matt_skill",
