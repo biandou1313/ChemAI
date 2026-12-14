@@ -1,12 +1,12 @@
 # Graph Report - ChemAI  (2026-12-14)
 
 ## Corpus Check
-- 172 files · ~129,589 words
+- 172 files · ~129,946 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 51 file(s) not represented in the graph (top: (none) 50, .mdc 1)
+- Unclassified: 50 file(s) not represented in the graph (top: (none) 49, .mdc 1)
 
 ## Summary
-- 1781 nodes · 1703 edges · 245 communities (170 shown, 75 thin omitted)
+- 1784 nodes · 1706 edges · 245 communities (170 shown, 75 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
@@ -195,6 +195,9 @@
 - 十五、依赖注入容器
 - 二十、chem_skills 目录设计
 - 二十二、逻辑 工厂模式
+- agent/__init__.py
+- app/__init__.py
+- main.py
 
 ## God Nodes (most connected - your core abstractions)
 1. `29. Agent 对话系统设计` - 25 edges
@@ -898,18 +901,18 @@ Nodes (3): 22.1 工厂定义, 22.2 与 SSE 去重的配合, 二十二、逻辑 �
 
 ## Knowledge Gaps
 - **1238 isolated node(s):** `block-dangerous-git.sh script`, `The five options`, `The tree`, `Primary and secondary sources`, `These are judgement calls` (+1233 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1344 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1347 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **75 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `40. Agentic GraphRAG 知识系统设计` connect `40. Agentic GraphRAG 知识系统设计` to `七、Agent 工具设计`, `六、知识图谱构建`, `五、自校正检索循环`, `八、评估与验证`, `29-Agent对话系统设计.md`, `二、Agent-Graph 交互架构`, `四、知识子图 -> Prompt 上下文注入`?**
-  _High betweenness centrality (0.059) - this node is a cross-community bridge._
+  _High betweenness centrality (0.054) - this node is a cross-community bridge._
 - **Why does `29. Agent 对话系统设计` connect `29. Agent 对话系统设计` to `十五、依赖注入容器`, `二十、chem_skills 目录设计`, `二十二、逻辑 工厂模式`, `4.2 四个 Persona 详情`, `二十一、前端 SSE 客户端处理`, `五、Guard 护栏层`, `六、Gateway 意图分类器`, `29-Agent对话系统设计.md`, `九、记忆管理`, `二、架构演进：v1 → v2`, `七、规划系统（Planner）`, `八、上下文管理`, `十一、错误处理`, `十九、Agent 对话管理 CRUD`, `十二、MCP 工具服务器`, `十四、LLM Provider 多路回退`, `三、工具完整目录`, `十三、SSE 事件协议`?**
   _High betweenness centrality (0.048) - this node is a cross-community bridge._
 - **Why does `24. AI出题与题库管理系统设计` connect `24. AI出题与题库管理系统设计` to `十三、真题库服务加载策略`, `一、系统定位与设计目标`, `九、知识图谱`, `十一、Agent 工具集成`, `十五、向量检索服务两层检索设计`, `五、题库管理系统`, `六、考试生命周期`, `四、变体题生成逻辑`, `二、出题工作台架构`, `Mode 1: AI 生成`, `29-Agent对话系统设计.md`, `七、历年真题库`, `八、向量检索架构`, `十六、LLM 服务能力总览`?**
-  _High betweenness centrality (0.040) - this node is a cross-community bridge._
+  _High betweenness centrality (0.039) - this node is a cross-community bridge._
 - **What connects `block-dangerous-git.sh script`, `The five options`, `The tree` to the rest of the system?**
   _1238 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `32. 家长端与通知系统设计` be split into smaller, more focused modules?**
