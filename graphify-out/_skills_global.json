@@ -1,0 +1,1287 @@
+﻿[
+  {
+    "name": "ask-matt",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\ask-matt",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "claude-handoff",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\claude-handoff",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "code-review",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\code-review",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "codebase-design",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\codebase-design",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "diagnosing-bugs",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\diagnosing-bugs",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "domain-modeling",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\domain-modeling",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "git-guardrails-claude-code",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\git-guardrails-claude-code",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "grill-me",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\grill-me",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "grill-with-docs",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\grill-with-docs",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "grilling",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\grilling",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "handoff",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\handoff",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "implement",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\implement",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "implement-spec",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\implement-spec",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "improve-codebase-architecture",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\improve-codebase-architecture",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "loop-me",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\loop-me",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "migrate-to-shoehorn",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\migrate-to-shoehorn",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "pr",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\pr",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "prototype",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\prototype",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "research",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\research",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "resolving-merge-conflicts",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\resolving-merge-conflicts",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "retro",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\retro",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "scaffold-exercises",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\scaffold-exercises",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "setup-matt-pocock-skills",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\setup-matt-pocock-skills",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "setup-pre-commit",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\setup-pre-commit",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "setup-ts-deep-modules",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\setup-ts-deep-modules",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "tdd",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\tdd",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "teach",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\teach",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "to-questionnaire",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\to-questionnaire",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "to-spec",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\to-spec",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "to-tickets",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\to-tickets",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "triage",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\triage",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "wait-what",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\wait-what",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "wayfinder",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\wayfinder",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "wizard",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\wizard",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "writing-beats",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\writing-beats",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "writing-for-agents",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\writing-for-agents",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "writing-fragments",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\writing-fragments",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "writing-shape",
+    "path": "C:\\Users\\Administrator\\.agents\\skills\\writing-shape",
+    "scope": "global",
+    "agents": [
+      "Codex",
+      "Cursor",
+      "GitHub Copilot"
+    ],
+    "source": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceUrl": "D:\\BaiduNetdiskDownload\\AGI大模型应用解决方案专家\\L3阶段\\26-教育agent全生命周期-化学agent AI coding落地（一）-26.10.8-灵玑老师\\第五节课(1)\\技术技能包\\skills-main\\skills-main",
+    "sourceType": "local",
+    "renamedFrom": null,
+    "status": "tracked"
+  },
+  {
+    "name": "gstack",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "autoplan",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-autoplan",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "benchmark",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-benchmark",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "benchmark-models",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-benchmark-models",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "browse",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-browse",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "canary",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-canary",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "careful",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-careful",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "claude-code",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-claude-code",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "codex",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-codex",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "context-restore",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-context-restore",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "context-save",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-context-save",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "cso",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-cso",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "design-consultation",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-design-consultation",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "design-html",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-design-html",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "design-review",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-design-review",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "design-shotgun",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-design-shotgun",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "deslop-shared-libs",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-deslop-shared-libs",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "devex-review",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-devex-review",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "diagram",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-diagram",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "document-generate",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-document-generate",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "document-release",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-document-release",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "freeze",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-freeze",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "guard",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-guard",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "health",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-health",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "investigate",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-investigate",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "ios-clean",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-ios-clean",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "ios-design-review",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-ios-design-review",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "ios-fix",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-ios-fix",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "ios-qa",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-ios-qa",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "ios-sync",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-ios-sync",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "land-and-deploy",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-land-and-deploy",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "landing-report",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-landing-report",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "learn",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-learn",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "make-pdf",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-make-pdf",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "office-hours",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-office-hours",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "open-gstack-browser",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-open-gstack-browser",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "pair-agent",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-pair-agent",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "plan-ceo-review",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-plan-ceo-review",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "plan-design-review",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-plan-design-review",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "plan-devex-review",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-plan-devex-review",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "plan-eng-review",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-plan-eng-review",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "plan-tune",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-plan-tune",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "qa",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-qa",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "qa-only",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-qa-only",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "review",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-review",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "scrape",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-scrape",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "setup-browser-cookies",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-setup-browser-cookies",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "setup-deploy",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-setup-deploy",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "setup-gbrain",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-setup-gbrain",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "ship",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-ship",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "skillify",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-skillify",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "spec",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-spec",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "sync-gbrain",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-sync-gbrain",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "unfreeze",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-unfreeze",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  },
+  {
+    "name": "gstack-upgrade",
+    "path": "C:\\Users\\Administrator\\.cursor\\skills\\gstack-upgrade",
+    "scope": "global",
+    "agents": [
+      "Cursor"
+    ],
+    "source": null,
+    "sourceUrl": null,
+    "sourceType": null,
+    "renamedFrom": null,
+    "status": "untracked"
+  }
+]
