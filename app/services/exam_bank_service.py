@@ -2,11 +2,15 @@
 
 from __future__ import annotations
 
+import logging
+
 from sqlalchemy import or_
 from sqlalchemy.orm import Session
 
 from app.domain.identity.models import ROLE_ADMIN
 from app.domain.teaching.models import Question, QuestionSet, QuestionSetItem
+
+logger = logging.getLogger(__name__)
 
 
 class ExamBankError(Exception):
@@ -119,6 +123,15 @@ def import_questions(
         db.add(item)
         created.append(item)
         existing.add(qid)
+        # Incremental vector upsert (Doc 24 §8.4); never fail bank import on Chroma errors
+        try:
+            from app.services import question_vector_service as qvs
+
+            q = db.get(Question, qid)
+            if q is not None:
+                qvs.upsert_question_chunks(q, db=db)
+        except Exception as exc:  # noqa: BLE001
+            logger.warning("vector upsert after bank import failed qid=%s: %s", qid, exc)
     db.flush()
     return created
 

@@ -18,6 +18,14 @@ class Settings(BaseSettings):
     access_token_minutes: int = 15
     refresh_token_days: int = 7
 
+    # Chroma / question vector retrieval (Doc 24 §8)
+    chroma_db_path: str = "data/chroma"
+    chroma_collection: str = "exam_questions"
+    chroma_embed_model: str = "text-embedding-v3"
+    chroma_embed_dim: int = 1024
+    vector_test_mode: bool = False
+    dashscope_api_key: str | None = None
+
 
 @lru_cache
 def get_settings() -> Settings:
