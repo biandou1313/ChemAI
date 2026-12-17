@@ -76,3 +76,13 @@ def test_exam_bank_and_publish_permissions():
     assert not has_permission(
         top_role=ROLE_TEACHER, resource="exam_bank", action="delete", teacher_sub_role=TEACHER_SUB_SUBJECT_LEAD
     )
+
+
+def test_diagnosis_permissions_matrix():
+    assert has_permission(top_role=ROLE_TEACHER, resource="diagnosis", action="update")
+    assert has_permission(top_role=ROLE_ADMIN, resource="diagnosis", action="update")
+    assert has_permission(top_role=ROLE_TEACHER, resource="diagnosis", action="read")
+    assert has_permission(top_role=ROLE_STUDENT, resource="diagnosis", action="read")
+    assert not has_permission(top_role=ROLE_STUDENT, resource="diagnosis", action="update")
+    assert not has_permission(top_role=ROLE_PARENT, resource="diagnosis", action="update")
+    assert not has_permission(top_role=ROLE_PARENT, resource="diagnosis", action="read")

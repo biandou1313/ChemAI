@@ -7,6 +7,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 
 from app.api import auth as auth_api
+from app.api import diagnosis as diagnosis_api
 from app.api import exam as exam_api
 from app.api import exam_bank as exam_bank_api
 from app.api import ocr as ocr_api
@@ -38,6 +39,7 @@ def create_app() -> FastAPI:
     app.include_router(exam_api.router)
     app.include_router(exam_bank_api.router)
     app.include_router(ocr_api.router)
+    app.include_router(diagnosis_api.router)
 
     @app.get("/health")
     def health():

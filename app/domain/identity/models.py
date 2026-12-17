@@ -53,6 +53,7 @@ class Student(Base):
     status: Mapped[str] = mapped_column(String(16), default=STATUS_APPROVED)
     bind_code: Mapped[str | None] = mapped_column(String(6))
     barrier_profile_json: Mapped[str | None] = mapped_column(String(512))
+    barrier_last_updated: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     practice_count: Mapped[int] = mapped_column(Integer, default=0)
     last_practice_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
 

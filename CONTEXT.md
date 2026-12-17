@@ -74,6 +74,14 @@ Per-student distribution of the three barrier types summing to 1.0, updated afte
 **Confidence / 诊断置信度**:
 Score on a diagnosis conclusion; values below 0.7 MUST surface “建议人工复核”.
 
+**Confidence Fusion / 置信度融合**:
+Combining a keyword Rule Preclassify hint with an LLM diagnosis into one final BarrierType and Confidence, then applying adoption bands (≥0.8 adopt; 0.7–0.8 adopt with attention; below 0.7 needs human review). When rule and LLM disagree on type, the final type follows the LLM and Confidence is lowered so the result is flagged for review. Confidence from fusion is not required to be persisted on StudentAnswer in the current slice.
+_Avoid_: treating “fusion” as a separate stored engine product; mixing with BarrierConfig thresholds
+
+**Rule Preclassify / 规则初筛**:
+Keyword-pattern first pass that may suggest a BarrierType with mid-range Confidence (about 0.5–0.7) or mark the answer uncertain before LLM analysis. Distinct from BarrierConfig consecutive-error thresholds used for practice/alerts.
+_Avoid_: calling BarrierConfig the diagnosis rule engine
+
 **Teacher Override / 教师覆盖**:
 Teacher-authored correction of a student's barrier profile or answer judgment that re-triggers downstream diagnosis when required.
 

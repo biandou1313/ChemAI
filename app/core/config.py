@@ -26,6 +26,14 @@ class Settings(BaseSettings):
     vector_test_mode: bool = False
     dashscope_api_key: str | None = None
 
+    # Barrier diagnosis LLM (Doc 26); stub when True or no API key
+    diagnosis_test_mode: bool = False
+    diagnosis_llm_api_key: str | None = None
+    diagnosis_llm_base_url: str = "https://dashscope.aliyuncs.com/compatible-mode/v1"
+    diagnosis_llm_model: str = "qwen-turbo"
+    diagnosis_batch_cap: int = 10
+    diagnosis_max_workers: int = 5
+
 
 @lru_cache
 def get_settings() -> Settings:
