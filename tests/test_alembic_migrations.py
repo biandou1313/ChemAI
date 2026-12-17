@@ -39,7 +39,7 @@ def test_upgrade_head_and_downgrade(tmp_path, monkeypatch):
 
     with engine.connect() as conn:
         ver = conn.execute(text("SELECT version_num FROM alembic_version")).scalar()
-    assert ver == "0003_exam_bank_lifecycle"
+    assert ver == "0004_diagnosis_engine"
 
     with engine.connect() as conn:
         cols = {c["name"] for c in inspect(engine).get_columns("exam_records")}
@@ -49,6 +49,9 @@ def test_upgrade_head_and_downgrade(tmp_path, monkeypatch):
         qs_cols = {c["name"] for c in inspect(engine).get_columns("question_sets")}
         assert "teacher_id" in qs_cols
         assert "is_system_preset" in qs_cols
+        student_cols = {c["name"] for c in inspect(engine).get_columns("students")}
+        assert "barrier_last_updated" in student_cols
+        assert "diagnosis_override_logs" in tables
 
     command.downgrade(cfg, "0002_teaching_ocr")
     with engine.connect() as conn:
