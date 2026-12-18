@@ -230,6 +230,35 @@ def test_student_forbidden_run_and_parent_forbidden_override(client, db_session)
     assert r2.status_code == 403
 
 
+def test_student_cannot_read_other_class_barrier(client, db_session):
+    from app.domain.org.models import Class, Grade
+
+    _, clazz, teacher, _, _, s_acc, _ = _seed_org(db_session)
+    grade = db_session.get(Grade, clazz.grade_id)
+    other = Class(grade_id=grade.id, name="2班")
+    db_session.add(other)
+    db_session.flush()
+    exam = ExamRecord(class_id=other.id, teacher_id=teacher.id, title="外班", status="Published")
+    db_session.add(exam)
+    db_session.commit()
+
+    s_token = create_access_token(user_id=s_acc.id, role=ROLE_STUDENT)
+    r = client.get(
+        f"/api/diagnosis/barrier/{other.id}/{exam.id}",
+        headers={"Authorization": f"Bearer {s_token}"},
+    )
+    assert r.status_code == 403
+
+
+def test_http_llm_requires_key_outside_test_mode():
+    from app.core.config import Settings
+
+    clf = dx.HttpLlmClassifier(Settings(diagnosis_test_mode=False, diagnosis_llm_api_key=None))
+    with pytest.raises(dx.DiagnosisServiceError) as ei:
+        clf.classify(stem="t", student_answer="a", correct_answer="b", history=[])
+    assert ei.value.code == "LLM_UNAVAILABLE"
+
+
 def test_run_llm_fusion_get_override_flow(client, db_session):
     os.environ["DIAGNOSIS_TEST_MODE"] = "1"
     from app.core.config import get_settings
@@ -295,6 +324,13 @@ def test_run_llm_fusion_get_override_flow(client, db_session):
     db_session.expire_all()
     student2 = db_session.get(Student, student.id)
     assert json.loads(student2.barrier_profile_json)["expression"] == 1.0
+
+    get_after = client.get(f"/api/diagnosis/barrier/{clazz.id}/{exam.id}", headers=h)
+    assert get_after.status_code == 200, get_after.text
+    after_row = get_after.json()["students"][0]
+    assert after_row["barrier_type"]["expression"] == 1.0
+    assert after_row["dominant_barrier"] == "expression"
+    assert after_row["needs_review"] is False
 
     get_settings.cache_clear()
     os.environ.pop("DIAGNOSIS_TEST_MODE", None)

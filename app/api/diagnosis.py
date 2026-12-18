@@ -74,6 +74,7 @@ def get_barrier(
             exam_id=exam_id,
             school_id=user.school_id,
             role=user.role,
+            student_id=user.student_id,
         )
     except diagnosis.DiagnosisServiceError as e:
         raise _map_error(e) from e

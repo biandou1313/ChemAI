@@ -14,7 +14,7 @@ import httpx
 from sqlalchemy.orm import Session
 
 from app.core.config import Settings, get_settings
-from app.domain.identity.models import ROLE_ADMIN, Student
+from app.domain.identity.models import ROLE_ADMIN, ROLE_STUDENT, Student
 from app.domain.org.models import Class, Grade
 from app.domain.teaching.models import DiagnosisOverrideLog, ExamRecord, Question, StudentAnswer
 
@@ -256,12 +256,17 @@ class HttpLlmClassifier:
 
     def classify(self, *, stem: str, student_answer: str, correct_answer: str, history: list[dict]) -> LlmResult:
         s = self.settings
-        if s.diagnosis_test_mode or not s.diagnosis_llm_api_key:
+        if s.diagnosis_test_mode:
             return StubLlmClassifier().classify(
                 stem=stem,
                 student_answer=student_answer,
                 correct_answer=correct_answer,
                 history=history,
+            )
+        if not s.diagnosis_llm_api_key:
+            raise DiagnosisServiceError(
+                "LLM_UNAVAILABLE",
+                "diagnosis_llm_api_key missing; set DIAGNOSIS_TEST_MODE=1 for stub",
             )
         user = (
             f"题目: {(stem or '')[:500]}\n"
@@ -306,9 +311,25 @@ def get_llm_classifier(settings: Settings | None = None) -> LlmClassifier:
     return HttpLlmClassifier(settings)
 
 
-def _assert_exam_school_scope(db: Session, exam: ExamRecord, *, school_id: int | None, role: str) -> None:
-    if role == ROLE_ADMIN or school_id is None:
+def _assert_exam_school_scope(
+    db: Session,
+    exam: ExamRecord,
+    *,
+    school_id: int | None,
+    role: str,
+    student_id: int | None = None,
+) -> None:
+    if role == ROLE_ADMIN:
         return
+    if role == ROLE_STUDENT:
+        if student_id is None:
+            raise DiagnosisServiceError("EXAM_FORBIDDEN", "student scope required")
+        stu = db.get(Student, student_id)
+        if stu is None or stu.class_id != exam.class_id:
+            raise DiagnosisServiceError("EXAM_FORBIDDEN", "exam not in student class")
+        return
+    if school_id is None:
+        raise DiagnosisServiceError("EXAM_FORBIDDEN", "school scope required")
     clazz = db.get(Class, exam.class_id)
     if clazz is None:
         raise DiagnosisServiceError("CLASS_NOT_FOUND")
@@ -317,14 +338,31 @@ def _assert_exam_school_scope(db: Session, exam: ExamRecord, *, school_id: int |
         raise DiagnosisServiceError("EXAM_FORBIDDEN", "exam not in school scope")
 
 
-def _assert_class_school_scope(db: Session, class_id: int, *, school_id: int | None, role: str) -> Class:
+def _assert_class_school_scope(
+    db: Session,
+    class_id: int,
+    *,
+    school_id: int | None,
+    role: str,
+    student_id: int | None = None,
+) -> Class:
     clazz = db.get(Class, class_id)
     if clazz is None:
         raise DiagnosisServiceError("CLASS_NOT_FOUND")
-    if role != ROLE_ADMIN and school_id is not None:
-        grade = db.get(Grade, clazz.grade_id)
-        if grade is None or grade.school_id != school_id:
-            raise DiagnosisServiceError("CLASS_FORBIDDEN", "class not in school scope")
+    if role == ROLE_ADMIN:
+        return clazz
+    if role == ROLE_STUDENT:
+        if student_id is None:
+            raise DiagnosisServiceError("CLASS_FORBIDDEN", "student scope required")
+        stu = db.get(Student, student_id)
+        if stu is None or stu.class_id != class_id:
+            raise DiagnosisServiceError("CLASS_FORBIDDEN", "class not in student scope")
+        return clazz
+    if school_id is None:
+        raise DiagnosisServiceError("CLASS_FORBIDDEN", "school scope required")
+    grade = db.get(Grade, clazz.grade_id)
+    if grade is None or grade.school_id != school_id:
+        raise DiagnosisServiceError("CLASS_FORBIDDEN", "class not in school scope")
     return clazz
 
 
@@ -579,15 +617,20 @@ def get_class_barrier_distribution(
     exam_id: int,
     school_id: int | None,
     role: str,
+    student_id: int | None = None,
     needs_review_answer_ids: set[int] | None = None,
 ) -> dict[str, Any]:
-    clazz = _assert_class_school_scope(db, class_id, school_id=school_id, role=role)
+    clazz = _assert_class_school_scope(
+        db, class_id, school_id=school_id, role=role, student_id=student_id
+    )
     exam = db.get(ExamRecord, exam_id)
     if exam is None:
         raise DiagnosisServiceError("EXAM_NOT_FOUND")
     if exam.class_id != class_id:
         raise DiagnosisServiceError("EXAM_CLASS_MISMATCH", "exam does not belong to class")
-    _assert_exam_school_scope(db, exam, school_id=school_id, role=role)
+    _assert_exam_school_scope(
+        db, exam, school_id=school_id, role=role, student_id=student_id
+    )
 
     students = db.query(Student).filter(Student.class_id == class_id).order_by(Student.id.asc()).all()
     review_ids = needs_review_answer_ids or set()
@@ -605,23 +648,33 @@ def get_class_barrier_distribution(
             )
             .all()
         )
-        if exam_answers:
+        has_override = (
+            db.query(DiagnosisOverrideLog.id)
+            .filter(DiagnosisOverrideLog.student_id == stu.id)
+            .limit(1)
+            .first()
+            is not None
+        )
+        # Override is authoritative; otherwise prefer exam-scoped diagnosed wrongs.
+        if has_override and stu.barrier_profile_json:
+            profile = parse_profile_json(stu.barrier_profile_json)
+            review_for_student: list[int] = []
+        elif exam_answers:
             counts = {k: 0 for k in BARRIER_TYPES}
             for a in exam_answers:
                 if a.barrier_type in counts:
                     counts[a.barrier_type] += 1
             total = sum(counts.values()) or 1
             profile = {k: round(counts[k] / total, 2) for k in BARRIER_TYPES}
+            review_for_student = [a.id for a in exam_answers if a.id in review_ids]
         else:
             profile = parse_profile_json(stu.barrier_profile_json)
+            review_for_student = []
 
         dom = dominant_barrier(profile)
         if any(profile[k] > 0 for k in BARRIER_TYPES):
             class_dist[dom] += 1
 
-        review_for_student = [
-            a.id for a in exam_answers if a.id in review_ids
-        ]
         student_payloads.append(
             {
                 "student_id": str(stu.id),
