@@ -900,9 +900,9 @@
     "semantic_hash": ""
   },
   "app/api/diagnosis.py": {
-    "mtime": 1797326996.1302326,
-    "seen": 1797327066.255585,
-    "ast_hash": "3d96a9fc119f4c2b2d3d54acbff122b7",
+    "mtime": 1797557468.2696166,
+    "seen": 1797557509.8345056,
+    "ast_hash": "fe8524c337ca5c547c80107ef1d1a4b8",
     "semantic_hash": ""
   },
   "app/api/exam.py": {
@@ -942,8 +942,8 @@
     "semantic_hash": ""
   },
   "app/core/config.py": {
-    "mtime": 1797326949.8874025,
-    "seen": 1797327066.255585,
+    "mtime": 1797494595.7974775,
+    "seen": 1797557509.8345056,
     "ast_hash": "6e4b32c167977da61f0ce495d0fef3d3",
     "semantic_hash": ""
   },
@@ -960,8 +960,8 @@
     "semantic_hash": ""
   },
   "app/main.py": {
-    "mtime": 1797326997.5417755,
-    "seen": 1797327066.255585,
+    "mtime": 1797494595.7984774,
+    "seen": 1797557509.8345056,
     "ast_hash": "adf9ea67719265d401cbc5ee93973ea8",
     "semantic_hash": ""
   },
@@ -1050,9 +1050,9 @@
     "semantic_hash": ""
   },
   "app/services/diagnosis_service.py": {
-    "mtime": 1797327007.5546496,
-    "seen": 1797327066.255585,
-    "ast_hash": "fe4c24f2008f0dc695390577160be544",
+    "mtime": 1797557468.2696166,
+    "seen": 1797557509.8345056,
+    "ast_hash": "ed726d026d6d5a3477cf8abca78aabb5",
     "semantic_hash": ""
   },
   "app/services/exam_service.py": {
@@ -1116,8 +1116,8 @@
     "semantic_hash": ""
   },
   "CONTEXT.md": {
-    "mtime": 1797326586.2617447,
-    "seen": 1797327066.255585,
+    "mtime": 1797494595.796483,
+    "seen": 1797557509.8345056,
     "ast_hash": "4100335a20ad034b52d5ddab45cfe296",
     "semantic_hash": ""
   },
@@ -1350,8 +1350,8 @@
     "semantic_hash": ""
   },
   "app/domain/identity/models.py": {
-    "mtime": 1797326943.3551023,
-    "seen": 1797327066.255585,
+    "mtime": 1797494595.7974775,
+    "seen": 1797557509.8345056,
     "ast_hash": "b406ceac2194e118e53a8c8fd290592e",
     "semantic_hash": ""
   },
@@ -1392,8 +1392,8 @@
     "semantic_hash": ""
   },
   "app/domain/teaching/models.py": {
-    "mtime": 1797326945.8072507,
-    "seen": 1797327066.255585,
+    "mtime": 1797494595.7974775,
+    "seen": 1797557509.8345056,
     "ast_hash": "c00230d0ede54801f044f175e52ebecb",
     "semantic_hash": ""
   },
@@ -1410,9 +1410,9 @@
     "semantic_hash": ""
   },
   "tests/test_alembic_migrations.py": {
-    "mtime": 1797256739.2433236,
-    "seen": 1797315923.7665021,
-    "ast_hash": "2c56c9f98a08fa6abee5d8f15bd78a41",
+    "mtime": 1797494696.1824865,
+    "seen": 1797557509.8345056,
+    "ast_hash": "bad45f56a88c0fc6dee2ccbe862c60dc",
     "semantic_hash": ""
   },
   "tests/test_auth_api.py": {
@@ -1422,8 +1422,8 @@
     "semantic_hash": ""
   },
   "tests/test_auth_jwt_rbac.py": {
-    "mtime": 1797327000.772516,
-    "seen": 1797327066.255585,
+    "mtime": 1797494595.8394775,
+    "seen": 1797557509.8345056,
     "ast_hash": "def080d23d65cc536b125b114ea09fd2",
     "semantic_hash": ""
   },
@@ -1530,9 +1530,9 @@
     "semantic_hash": ""
   },
   "openspec/specs/auth-rbac/spec.md": {
-    "mtime": 1797238591.0816922,
-    "seen": 1797239160.1381242,
-    "ast_hash": "9f670360bdadcf6990c6ed6ae432c116",
+    "mtime": 1797494595.8384764,
+    "seen": 1797557509.8345056,
+    "ast_hash": "81d33ad768152dedd586088d5c3ccebf",
     "semantic_hash": ""
   },
   "openspec/specs/ocr-data-model/spec.md": {
@@ -1548,9 +1548,9 @@
     "semantic_hash": ""
   },
   "openspec/specs/teaching-data-model/spec.md": {
-    "mtime": 1797238591.0826912,
-    "seen": 1797239160.1381242,
-    "ast_hash": "290ebe83776ef764b770dc2f5469dd12",
+    "mtime": 1797494595.8384764,
+    "seen": 1797557509.8345056,
+    "ast_hash": "dad9462e97a88f7063ee53ab0f3e3726",
     "semantic_hash": ""
   },
   "app/services/equation_audit_service.py": {
@@ -2070,63 +2070,69 @@
     "semantic_hash": ""
   },
   "alembic/versions/0004_diagnosis_engine.py": {
-    "mtime": 1797326948.7016575,
-    "seen": 1797327066.255585,
+    "mtime": 1797494595.796483,
+    "seen": 1797557509.8345056,
     "ast_hash": "2d8287a94530b24e1f8ee3656fb3afad",
     "semantic_hash": ""
   },
   "tests/test_diagnosis_engine.py": {
-    "mtime": 1797327049.2787244,
-    "seen": 1797327066.255585,
-    "ast_hash": "fe0b89bdcd066c0cea0069a72d859a18",
+    "mtime": 1797557484.514692,
+    "seen": 1797557509.8345056,
+    "ast_hash": "0e2e15373b072d99d3a30cea44f90685",
     "semantic_hash": ""
   },
   "docs/adr/0017-barrier-confidence-fusion.md": {
-    "mtime": 1797326631.1416235,
-    "seen": 1797327066.255585,
+    "mtime": 1797494595.7984774,
+    "seen": 1797557509.8345056,
     "ast_hash": "338f98c42678aa9ca7b87cb244ae37b3",
     "semantic_hash": ""
   },
-  "openspec/changes/diagnosis-engine/.openspec.yaml": {
-    "mtime": 1797326174.0617278,
-    "seen": 1797327066.255585,
-    "ast_hash": "b7d958f7077a3f593e548b0b93df6025",
+  "openspec/changes/archive/2026-12-17-diagnosis-engine/.openspec.yaml": {
+    "mtime": 1797494595.8364782,
+    "seen": 1797557509.8345056,
+    "ast_hash": "2db859dda60ad9b551962cf90c6d145a",
     "semantic_hash": ""
   },
-  "openspec/changes/diagnosis-engine/design.md": {
-    "mtime": 1797326698.359822,
-    "seen": 1797327066.255585,
+  "openspec/changes/archive/2026-12-17-diagnosis-engine/design.md": {
+    "mtime": 1797494595.8374772,
+    "seen": 1797557509.8345056,
     "ast_hash": "c93f037a7492a8ad45f288f918327cb6",
     "semantic_hash": ""
   },
-  "openspec/changes/diagnosis-engine/proposal.md": {
-    "mtime": 1797326682.6719115,
-    "seen": 1797327066.255585,
+  "openspec/changes/archive/2026-12-17-diagnosis-engine/proposal.md": {
+    "mtime": 1797494595.8374772,
+    "seen": 1797557509.8345056,
     "ast_hash": "a4754ae663a4ff8f7a149ddae42dc6d0",
     "semantic_hash": ""
   },
-  "openspec/changes/diagnosis-engine/specs/auth-rbac/spec.md": {
-    "mtime": 1797326252.5081005,
-    "seen": 1797327066.255585,
+  "openspec/changes/archive/2026-12-17-diagnosis-engine/specs/auth-rbac/spec.md": {
+    "mtime": 1797494595.8374772,
+    "seen": 1797557509.8345056,
     "ast_hash": "eba1f74575be243515bbee56286a1992",
     "semantic_hash": ""
   },
-  "openspec/changes/diagnosis-engine/specs/barrier-diagnosis/spec.md": {
-    "mtime": 1797326690.9248981,
-    "seen": 1797327066.255585,
+  "openspec/changes/archive/2026-12-17-diagnosis-engine/specs/barrier-diagnosis/spec.md": {
+    "mtime": 1797494595.8374772,
+    "seen": 1797557509.8345056,
     "ast_hash": "0678543be60ad14f71ebe6018e768ad2",
     "semantic_hash": ""
   },
-  "openspec/changes/diagnosis-engine/specs/teaching-data-model/spec.md": {
-    "mtime": 1797326248.5827157,
-    "seen": 1797327066.255585,
+  "openspec/changes/archive/2026-12-17-diagnosis-engine/specs/teaching-data-model/spec.md": {
+    "mtime": 1797494595.8374772,
+    "seen": 1797557509.8345056,
     "ast_hash": "9093821661083313487aa736e9ea1bd9",
     "semantic_hash": ""
   },
-  "openspec/changes/diagnosis-engine/tasks.md": {
-    "mtime": 1797327059.869499,
-    "seen": 1797327066.255585,
+  "openspec/changes/archive/2026-12-17-diagnosis-engine/tasks.md": {
+    "mtime": 1797494595.8384764,
+    "seen": 1797557509.8345056,
     "ast_hash": "90b2d9e31073b4300f0c18899794a673",
+    "semantic_hash": ""
+  },
+  "openspec/specs/barrier-diagnosis/spec.md": {
+    "mtime": 1797494595.8384764,
+    "seen": 1797557509.8345056,
+    "ast_hash": "adc2ef57f80ee9ea5007ed15b7e7ea52",
     "semantic_hash": ""
   }
 }
